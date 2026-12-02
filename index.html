@@ -169,6 +169,10 @@ footer b{color:#344054}
 .sec .h h4{margin:0;font-size:12px;color:#344054}
 .sec .h a{font-size:10px;color:#175cd3;text-decoration:none;font-weight:700}
 .sec .big{font-size:22px;font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.janlist{display:flex;flex-wrap:wrap;gap:4px}
+.janc{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums;background:#eef4ff;color:#175cd3;border:1px solid #d1e0ff;border-radius:7px;padding:3px 6px}
+.janc small{font-size:9px;font-weight:600;color:#6172a8;margin-left:4px}
+.janhint{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;color:#175cd3;background:#eef4ff;border-radius:6px;padding:1px 5px}
 .sec .meta{font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.6}
 .sec .meta b{color:#344054}
 .sec.official{background:#f8fafc}
@@ -237,7 +241,7 @@ footer b{color:#344054}
     </button>
     <div class="search">
       <span class="ic">🔍</span>
-      <input id="q" type="search" inputmode="search" placeholder="機種名・型番・JANで検索" autocomplete="off" aria-label="検索">
+      <input id="q" type="search" inputmode="search" placeholder="商品名・型番・JAN（下4桁OK）で検索…" autocomplete="off" aria-label="商品名・型番・JAN（下4桁OK）で検索">
       <button class="clear" id="clearQ" aria-label="検索をクリア">✕</button>
     </div>
     <div class="tabs" id="tabs" role="tablist">
@@ -407,8 +411,36 @@ function inCat(p, cat){
   return g.includes(p.category);
 }
 
+/* ===== 検索（JAN下4桁対応） ===== */
+/* 数字だけの検索はJANとして扱う。全角数字・ハイフン・空白は無視。 */
+function queryInfo(){
+  const raw = (state.q||'').normalize('NFKC').trim().toLowerCase();
+  const digits = raw.replace(/[\s-]/g, '');
+  const isJan = /^\d{4,14}$/.test(digits);
+  return {q: isJan ? digits : raw, isJan};
+}
+function janScore(p, q){
+  const js = p.jans || [];
+  if(!js.length) return 0;
+  if(js.indexOf(q) >= 0) return 1;               // JAN完全一致
+  if(js.some(j => j.endsWith(q))) return 2;       // 末尾一致（下4桁など）
+  if(js.some(j => j.indexOf(q) >= 0)) return 3;   // 部分一致
+  return 0;
+}
+function matchScore(p, q, isJan){
+  if(!q) return 0;
+  if(isJan){
+    const s = janScore(p, q);
+    if(s) return s;
+    const hay = [p.name, p.brand, p.capacity].join(' ').toLowerCase();
+    return hay.indexOf(q) >= 0 ? 7 : 99;          // 商品名に偶然入った数字は後ろ
+  }
+  const hay = [p.name, p.brand, p.capacity, ...(p.jans||[])].join(' ').toLowerCase();
+  return hay.indexOf(q) >= 0 ? 0 : 99;
+}
+
 function filtered(){
-  const q = state.q.trim().toLowerCase();
+  const {q, isJan} = queryInfo();
   let arr = ALL.filter(p=>{
     if(!inCat(p, state.cat)) return false;
     if(state.plus && !(hasOfficial(p) && p.diff > 0)) return false;
@@ -416,15 +448,17 @@ function filtered(){
     if(state.both && !(p.stores.mobile && p.stores.ichome)) return false;
     if(state.fav && !favs.has(p.id)) return false;
     if(q){
-      const hay = [p.name, p.brand, p.capacity, ...(p.jans||[])].join(' ').toLowerCase();
-      if(!hay.includes(q)) return false;
-    }
+      const sc = matchScore(p, q, isJan);
+      p._q = sc;
+      if(sc >= 99) return false;
+    } else p._q = 0;
     return true;
   });
   const s = state.sort;
   const byName = (a,b) => a.name.localeCompare(b.name,'ja');
   const dv = p => hasOfficial(p) ? p.diff : null;
   arr.sort((a,b)=>{
+    if(isJan && a._q !== b._q) return a._q - b._q;   // JAN一致を優先
     if(s==='diffAsc'){
       const da = dv(a), db = dv(b);
       if(da===null && db===null) return byName(a,b);
@@ -548,7 +582,9 @@ function render(){
   const show = arr.slice(0, state.shown);
   listEl.innerHTML = show.map((p,i)=>cardHTML(p, i+1)).join('');
   $('#empty').hidden = arr.length>0;
-  $('#resultText').innerHTML = `<b>${arr.length.toLocaleString('ja-JP')}</b>件を表示 <span style="font-size:11px">／ 全${ALL.length.toLocaleString('ja-JP')}件</span>`;
+  const qi = queryInfo();
+  $('#resultText').innerHTML = `<b>${arr.length.toLocaleString('ja-JP')}</b>件を表示 <span style="font-size:11px">／ 全${ALL.length.toLocaleString('ja-JP')}件</span>`
+    + (qi.isJan && arr.length ? '<span class="janhint">JAN末尾一致を優先</span>' : '');
   $('#sortLabel').textContent = SORT_SHORT[state.sort];
   const sm = $('#showmore');
   if(arr.length > show.length){
@@ -605,6 +641,18 @@ function openSheet(p){
   const bothLine = (st.mobile && st.ichome)
     ? `<div class="line sub"><span>2店舗の差（買取一丁目 − モバイル一番）</span><b>${signedYen(st.ichome.price - st.mobile.price)}</b></div>`
     : '';
+  const janList = p.jans || [];
+  const janShown = janList.slice(0, 8);
+  const janSec = janList.length
+    ? `<div class="sec jan">
+        <div class="h"><h4>JANコード</h4><span style="font-size:10px;color:#98a2b3">${janList.length}件</span></div>
+        <div class="janlist">${janShown.map(j=>`<span class="janc">${j}<small>末尾 ${j.slice(-4)}</small></span>`).join('')}${janList.length>janShown.length?`<span class="janc" style="background:#f2f4f7;color:#475467;border-color:#e4e7ec">他 ${janList.length-janShown.length}件</span>`:''}</div>
+        <div class="meta">店舗の掲載データに記載されたJANです。検索欄に下4桁を入れると、この商品が上位に表示されます。</div>
+      </div>`
+    : `<div class="sec jan">
+        <div class="h"><h4>JANコード</h4></div>
+        <div class="meta">店舗の掲載データにJANの記載がない商品です。商品名・型番で検索してください。</div>
+      </div>`;
   const officialSec = hasOfficial(p)
     ? `<div class="sec official">
         <div class="h"><h4>メーカー公式定価（税込）</h4><a href="${o.source}" target="_blank" rel="noopener">出典 ↗</a></div>
@@ -631,6 +679,7 @@ function openSheet(p){
       ${bothLine}
     </div>`;
   $('#sheetBody').innerHTML = `
+    ${janSec}
     ${officialSec}
     ${storeSec('mobile','store-m','📱')}
     ${storeSec('ichome','store-i','🏪')}
@@ -657,11 +706,12 @@ function closeSheet(){
 function compareText(p){
   const m=p.stores.mobile, i=p.stores.ichome;
   const head = [p.name, hasOfficial(p) ? `公式定価 ${YEN(p.official.price)}円` : '公式定価 未確認'].join('｜');
+  const janLine = (p.jans && p.jans.length) ? `\nJAN ${p.jans.join(' / ')}` : '';
   const stores = `モバイル一番 ${m?YEN(m.price)+'円':'取扱なし'} / 買取一丁目 ${i?YEN(i.price)+'円':'取扱なし'}`;
   const best = hasOfficial(p)
     ? `最高買取 ${YEN(p.best_price)}円（${diffText(p.diff)}・還元率 ${p.rate.toFixed(1)}%）`
     : `最高買取 ${YEN(p.best_price)}円（2店舗比較）`;
-  return `${head}\n${stores}\n${best}\n買取差額ナビ ${BASE_URL}`;
+  return `${head}${janLine}\n${stores}\n${best}\n買取差額ナビ ${BASE_URL}`;
 }
 async function copyText(text){
   try{
