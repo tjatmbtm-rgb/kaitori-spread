@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-03T02:30+09:00",
-"fetched_at": "2026-12-03T02:30+09:00",
+"generated_at": "2026-12-03T02:33+09:00",
+"fetched_at": "2026-12-03T02:33+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -24,18 +24,18 @@
 "updated_label": "2026年12月3日取得"
 }
 },
-"count": 10505,
+"count": 10605,
 "with_official": 1170,
 "both": 4211,
 "plus": 75,
 "store_counts": {
 "ichome": 7063,
 "mobile": 2144,
-"rudeya": 3309,
+"rudeya": 3409,
 "morimori": 3848
 },
 "categories": {
-"other": 1638,
+"other": 1738,
 "camera": 1211,
 "pcparts": 1114,
 "android": 843,
@@ -71169,6 +71169,924 @@
 ]
 },
 {
+"id": "jan-4530935586127-1511a8",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [オリーブ/カーキ] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5045",
+"code": "5045"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586127"
+]
+},
+{
+"id": "jan-4530935586110-4d057c",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [オリーブ/カーキ] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5044",
+"code": "5044"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586110"
+]
+},
+{
+"id": "jan-4530935586134-598f97",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [オリーブ/カーキ] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5046",
+"code": "5046"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586134"
+]
+},
+{
+"id": "jan-4530935586073-cae001",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [ベージュ/カーキ] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5042",
+"code": "5042"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586073"
+]
+},
+{
+"id": "jan-4530935586066-d10c09",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [ベージュ/カーキ] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5041",
+"code": "5041"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586066"
+]
+},
+{
+"id": "jan-4530935586080-741cd9",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) OVERLAND [ベージュ/カーキ] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5043",
+"code": "5043"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935586080"
+]
+},
+{
+"id": "jan-4530935624713-2d148c",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ダークモカ] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5048",
+"code": "5048"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624713"
+]
+},
+{
+"id": "jan-4530935624706-f0af18",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ダークモカ] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5047",
+"code": "5047"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624706"
+]
+},
+{
+"id": "jan-4530935624720-19236e",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ダークモカ] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5049",
+"code": "5049"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624720"
+]
+},
+{
+"id": "jan-4530935624669-d397bf",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ナイトブルー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5051",
+"code": "5051"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624669"
+]
+},
+{
+"id": "jan-4530935624652-f73f02",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ナイトブルー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5050",
+"code": "5050"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624652"
+]
+},
+{
+"id": "jan-4530935624676-815021",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) REACT [ナイトブルー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5052",
+"code": "5052"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624676"
+]
+},
+{
+"id": "jan-4530935624362-559663",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [アイスブルー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5026",
+"code": "5026"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624362"
+]
+},
+{
+"id": "jan-4530935624355-640b3e",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [アイスブルー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5025",
+"code": "5025"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624355"
+]
+},
+{
+"id": "jan-4530935624379-6f759b",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [アイスブルー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5027",
+"code": "5027"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935624379"
+]
+},
+{
+"id": "jan-4530935550579-8f9376",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [フラットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 32000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5039",
+"code": "5039"
+}
+},
+"best_price": 32000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550579"
+]
+},
+{
+"id": "jan-4530935550562-f0b768",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [フラットブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 32000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5038",
+"code": "5038"
+}
+},
+"best_price": 32000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550562"
+]
+},
+{
+"id": "jan-4530935550586-6efd2e",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [フラットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 32000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5040",
+"code": "5040"
+}
+},
+"best_price": 32000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550586"
+]
+},
+{
+"id": "jan-4530935550524-66d51d",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [モダングレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5022",
+"code": "5022"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550524"
+]
+},
+{
+"id": "jan-4530935550517-d26bf9",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [モダングレー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5021",
+"code": "5021"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550517"
+]
+},
+{
+"id": "jan-4530935550531-eff840",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [モダングレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5023",
+"code": "5023"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550531"
+]
+},
+{
+"id": "jan-4530935550425-3a975d",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [白] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4926",
+"code": "4926"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550425"
+]
+},
+{
+"id": "jan-4530935550418-469620",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [白] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4925",
+"code": "4925"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550418"
+]
+},
+{
+"id": "jan-4530935550432-189305",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [白] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4927",
+"code": "4927"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550432"
+]
+},
+{
+"id": "jan-4530935550470-0d1c0e",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [赤] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5031",
+"code": "5031"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550470"
+]
+},
+{
+"id": "jan-4530935550463-e96240",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [赤] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5030",
+"code": "5030"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550463"
+]
+},
+{
+"id": "jan-4530935550487-c38892",
+"category": "other",
+"brand": "",
+"name": "Arai RAPIDE-NEO (ラパイド ネオ) フルフェイス ヘルメット [赤] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5033",
+"code": "5033"
+}
+},
+"best_price": 35000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935550487"
+]
+},
+{
 "id": "jan-4530935651962-632d51",
 "category": "other",
 "brand": "",
@@ -71496,6 +72414,618 @@
 "updated_at": "2026-12-03",
 "jans": [
 "4530935643134"
+]
+},
+{
+"id": "jan-4530935524181-11ae9b",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [エムジーグレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5003",
+"code": "5003"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524181"
+]
+},
+{
+"id": "jan-4530935524174-d3d4db",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [エムジーグレー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5002",
+"code": "5002"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524174"
+]
+},
+{
+"id": "jan-4530935524198-60eb07",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [エムジーグレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5004",
+"code": "5004"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524198"
+]
+},
+{
+"id": "jan-4530935524235-d746e7",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [カームレッド] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5009",
+"code": "5009"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524235"
+]
+},
+{
+"id": "jan-4530935524228-744a96",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [カームレッド] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5008",
+"code": "5008"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524228"
+]
+},
+{
+"id": "jan-4530935524242-524247",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [カームレッド] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5010",
+"code": "5010"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524242"
+]
+},
+{
+"id": "jan-4530935524082-8aa3dd",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4997",
+"code": "4997"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524082"
+]
+},
+{
+"id": "jan-4530935524075-123eb0",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4996",
+"code": "4996"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524075"
+]
+},
+{
+"id": "jan-4530935524099-596fcc",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4998",
+"code": "4998"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524099"
+]
+},
+{
+"id": "jan-4530935524136-7f8e78",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスホワイト] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4970",
+"code": "4970"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524136"
+]
+},
+{
+"id": "jan-4530935524129-5246a6",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスホワイト] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4969",
+"code": "4969"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524129"
+]
+},
+{
+"id": "jan-4530935524143-4b43b3",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [グラスホワイト] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4971",
+"code": "4971"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524143"
+]
+},
+{
+"id": "jan-4530935524280-1c148a",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [フラットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5000",
+"code": "5000"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524280"
+]
+},
+{
+"id": "jan-4530935524273-8eb0cf",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [フラットブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4999",
+"code": "4999"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524273"
+]
+},
+{
+"id": "jan-4530935524297-278948",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [フラットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5001",
+"code": "5001"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935524297"
+]
+},
+{
+"id": "jan-4530935548040-804fe2",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [モダングレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5006",
+"code": "5006"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935548040"
+]
+},
+{
+"id": "jan-4530935548033-46263b",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [モダングレー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5005",
+"code": "5005"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935548033"
+]
+},
+{
+"id": "jan-4530935548057-da6369",
+"category": "other",
+"brand": "",
+"name": "Arai VZ-Ram (VZ-ラム) ジェットヘルメット [モダングレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 36000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5007",
+"code": "5007"
+}
+},
+"best_price": 36000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4530935548057"
 ]
 },
 {
@@ -166595,6 +168125,924 @@
 ]
 },
 {
+"id": "jan-4966094584788-cc6fa9",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [クールガンメタ] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4993",
+"code": "4993"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584788"
+]
+},
+{
+"id": "jan-4966094584771-1c82ab",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [クールガンメタ] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4992",
+"code": "4992"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584771"
+]
+},
+{
+"id": "jan-4966094584795-afddb9",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [クールガンメタ] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4994",
+"code": "4994"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584795"
+]
+},
+{
+"id": "jan-4966094584733-de98f0",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [シャイニーレッド] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4988",
+"code": "4988"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584733"
+]
+},
+{
+"id": "jan-4966094584726-3d088c",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [シャイニーレッド] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4985",
+"code": "4985"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584726"
+]
+},
+{
+"id": "jan-4966094584740-2fc620",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [シャイニーレッド] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4989",
+"code": "4989"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584740"
+]
+},
+{
+"id": "jan-4966094584634-02c6e4",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [パールホワイト] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 19000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4982",
+"code": "4982"
+}
+},
+"best_price": 19000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584634"
+]
+},
+{
+"id": "jan-4966094584627-706f05",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [パールホワイト] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 19000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4981",
+"code": "4981"
+}
+},
+"best_price": 19000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584627"
+]
+},
+{
+"id": "jan-4966094584641-7a08f5",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO KAMUI-3 (カムイ3) フルフェイスヘルメット [パールホワイト] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 20000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4983",
+"code": "4983"
+}
+},
+"best_price": 20000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094584641"
+]
+},
+{
+"id": "jan-4966094596019-a0b838",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [シャイニーレッド] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4801",
+"code": "4801"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596019"
+]
+},
+{
+"id": "jan-4966094596002-5a2d07",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [シャイニーレッド] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4800",
+"code": "4800"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596002"
+]
+},
+{
+"id": "jan-4966094596026-800123",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [シャイニーレッド] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4802",
+"code": "4802"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596026"
+]
+},
+{
+"id": "jan-4966094596095-d64369",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [フラットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4798",
+"code": "4798"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596095"
+]
+},
+{
+"id": "jan-4966094596088-14449e",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [フラットブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4797",
+"code": "4797"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596088"
+]
+},
+{
+"id": "jan-4966094596101-8c4ef5",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [フラットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4799",
+"code": "4799"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596101"
+]
+},
+{
+"id": "jan-4966094595975-6a5f55",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ブラックメタリック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4804",
+"code": "4804"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595975"
+]
+},
+{
+"id": "jan-4966094595968-056b52",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ブラックメタリック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4803",
+"code": "4803"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595968"
+]
+},
+{
+"id": "jan-4966094595982-ff3f42",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ブラックメタリック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 21000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4805",
+"code": "4805"
+}
+},
+"best_price": 21000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595982"
+]
+},
+{
+"id": "jan-4966094595937-3ae043",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ホワイトメタリック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 24000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4807",
+"code": "4807"
+}
+},
+"best_price": 24000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595937"
+]
+},
+{
+"id": "jan-4966094595920-2914d6",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ホワイトメタリック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4806",
+"code": "4806"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595920"
+]
+},
+{
+"id": "jan-4966094595944-04b33d",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ホワイトメタリック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 23000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4811",
+"code": "4811"
+}
+},
+"best_price": 23000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094595944"
+]
+},
+{
+"id": "jan-4966094596057-71af0b",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ミディアムグレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 21500,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4809",
+"code": "4809"
+}
+},
+"best_price": 21500,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596057"
+]
+},
+{
+"id": "jan-4966094596040-94c81c",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ミディアムグレー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 22000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4808",
+"code": "4808"
+}
+},
+"best_price": 22000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596040"
+]
+},
+{
+"id": "jan-4966094596064-78665c",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO RYUKI (リュウキ) フルフェイスヘルメット [ミディアムグレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 23000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4810",
+"code": "4810"
+}
+},
+"best_price": 23000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094596064"
+]
+},
+{
+"id": "jan-4966094601805-83e08f",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO SHUMA (シューマ) フルフェイスヘルメット [フラットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 17000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4899",
+"code": "4899"
+}
+},
+"best_price": 17000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094601805"
+]
+},
+{
+"id": "jan-4966094601799-706586",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO SHUMA (シューマ) フルフェイスヘルメット [フラットブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 15500,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4897",
+"code": "4897"
+}
+},
+"best_price": 15500,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094601799"
+]
+},
+{
+"id": "jan-4966094601812-78011b",
+"category": "other",
+"brand": "",
+"name": "OGK KABUTO SHUMA (シューマ) フルフェイスヘルメット [フラットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 17000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4902",
+"code": "4902"
+}
+},
+"best_price": 17000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4966094601812"
+]
+},
+{
 "id": "jan-4949443023558-ea9b22",
 "category": "pcparts",
 "brand": "",
@@ -220794,6 +223242,958 @@
 "updated_at": "2026-12-03",
 "jans": [
 "4974365838584"
+]
+},
+{
+"id": "jan-4512048570323-3a4e60",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [オフホワイト] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5092",
+"code": "5092"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570323"
+]
+},
+{
+"id": "jan-4512048570316-9f0042",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [オフホワイト] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5089",
+"code": "5089"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570316"
+]
+},
+{
+"id": "jan-4512048570330-a93349",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [オフホワイト] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5093",
+"code": "5093"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570330"
+]
+},
+{
+"id": "jan-4512048570125-b87523",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [バサルトグレー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"url": "/product/item/5140",
+"code": "5140",
+"count": 2
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570125"
+]
+},
+{
+"id": "jan-4512048570132-7c4bcb",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [バサルトグレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5148",
+"code": "5148"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570132"
+]
+},
+{
+"id": "jan-4512048570170-d16fe6",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5127",
+"code": "5127"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570170"
+]
+},
+{
+"id": "jan-4512048570163-bb060b",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5126",
+"code": "5126"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570163"
+]
+},
+{
+"id": "jan-4512048570187-40d87b",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5129",
+"code": "5129"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570187"
+]
+},
+{
+"id": "jan-4512048570279-9ea94b",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [マットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5132",
+"code": "5132"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570279"
+]
+},
+{
+"id": "jan-4512048570262-69622b",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [マットブラック] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5131",
+"code": "5131"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570262"
+]
+},
+{
+"id": "jan-4512048570286-1862db",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [マットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5134",
+"code": "5134"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570286"
+]
+},
+{
+"id": "jan-4512048570224-6e14d9",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ラグナブルー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5151",
+"code": "5151"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570224"
+]
+},
+{
+"id": "jan-4512048570217-6da8c7",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ラグナブルー] Mサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5150",
+"code": "5150"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570217"
+]
+},
+{
+"id": "jan-4512048570231-567ae7",
+"category": "other",
+"brand": "",
+"name": "SHOEI Glamster (グラムスター) [ラグナブルー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 43000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5152",
+"code": "5152"
+}
+},
+"best_price": 43000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048570231"
+]
+},
+{
+"id": "jan-4512048571771-0ee340",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [バサルトグレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5069",
+"code": "5069"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571771"
+]
+},
+{
+"id": "jan-4512048571788-c69798",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [バサルトグレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5070",
+"code": "5070"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571788"
+]
+},
+{
+"id": "jan-4512048571832-425345",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4918",
+"code": "4918"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571832"
+]
+},
+{
+"id": "jan-4512048571849-3b7e9d",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/4921",
+"code": "4921"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571849"
+]
+},
+{
+"id": "jan-4512048572075-a2306a",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットディープグレー] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5075",
+"code": "5075"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572075"
+]
+},
+{
+"id": "jan-4512048572082-4e51eb",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットディープグレー] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5076",
+"code": "5076"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572082"
+]
+},
+{
+"id": "jan-4512048571955-96a335",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットブラック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5057",
+"code": "5057"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571955"
+]
+},
+{
+"id": "jan-4512048571962-73658f",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットブラック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5058",
+"code": "5058"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571962"
+]
+},
+{
+"id": "jan-4512048572013-58c6bf",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットブルーメタリック] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5072",
+"code": "5072"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572013"
+]
+},
+{
+"id": "jan-4512048572020-fe711e",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [マットブルーメタリック] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5073",
+"code": "5073"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572020"
+]
+},
+{
+"id": "jan-4512048571894-90c85f",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ルミナスホワイト] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5054",
+"code": "5054"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571894"
+]
+},
+{
+"id": "jan-4512048571900-063356",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ルミナスホワイト] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5055",
+"code": "5055"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048571900"
+]
+},
+{
+"id": "jan-4512048572136-8577ab",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ワインレッド] Lサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5078",
+"code": "5078"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572136"
+]
+},
+{
+"id": "jan-4512048572143-486101",
+"category": "other",
+"brand": "",
+"name": "SHOEI Z-8 (ゼットエイト) [ワインレッド] XLサイズ",
+"capacity": "",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"rudeya": {
+"price": 38000,
+"condition": "新品",
+"deduction": "新品未開封品のみ。展示品買取不可。外箱のダメージ、汚れ買取不可。",
+"url": "/product/item/5079",
+"code": "5079"
+}
+},
+"best_price": 38000,
+"best_store": "rudeya",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-03",
+"jans": [
+"4512048572143"
 ]
 },
 {
