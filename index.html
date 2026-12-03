@@ -6,6 +6,7 @@
 <title>買取差額ナビ｜スマホ・家電・ゲーム・カメラの定価と買取価格を全商品比較</title>
 <meta name="description" content="買取一丁目・モバイル一番・買取ルデヤ・森森買取の最高買取価格を、メーカー公式定価と1件ずつ照合。iPhone・Android・iPad・Mac・ゲーム・カメラ・家電など12,811商品を、1商品ずつ4店舗の価格を並べて比較。差額順の順位付きで、色減額などの注意もひと目で分かります。">
 <meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='46' font-size='36' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%E5%B7%AE%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://tjatmbtm-rgb.github.io/kaitori-spread/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="買取差額ナビ｜スマホ・家電・ゲーム・カメラの定価と買取価格を全商品比較">
@@ -115,6 +116,9 @@ main{padding-bottom:34px}
 .badge{display:inline-block;font-size:8.5px;font-weight:800;border-radius:4px;padding:1px 4px;vertical-align:1px;letter-spacing:.02em}
 .badge.mobile{background:#eaf1ff;color:#175cd3}
 .badge.ichome{background:#fff0e8;color:#c2410c}
+.badge.rudeya{background:#f4f0ff;color:#6941c6}
+.badge.morimori{background:#e9f9ef;color:#027a48}
+.badge.wiki{background:#f2f4f7;color:#475467}
 .rate-row{display:flex;align-items:center;gap:8px;margin-top:9px}
 .bar{flex:1;height:7px;background:#eef2f6;border-radius:999px;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#667085,#98a2b3)}
@@ -232,6 +236,9 @@ footer b{color:#344054}
 @media (min-width:600px){
   .list{grid-template-columns:1fr 1fr}
   .card{margin:0}
+  /* PCでは詳細シートも本文と同じ幅にそろえる（全幅に伸びるのを防ぐ） */
+  .sheet{width:760px;left:50%;right:auto;transform:translate(-50%,102%)}
+  .sheet.open{transform:translate(-50%,0)}
 }
 </style>
 </head>
@@ -246,7 +253,7 @@ footer b{color:#344054}
     <p class="lead">買取一丁目・モバイル一番・買取ルデヤ・森森買取の<strong>最高買取価格</strong>を、メーカー公式定価と<strong>1件ずつ照合</strong>。<br>1商品ずつ店舗ごとの価格を並べて、プラスもマイナスも差額がひと目で分かります。</p>
     <div class="stats">
       <div class="stat"><span>収録商品</span><b>12,811<i>件</i></b></div>
-      <div class="stat"><span>2店舗以上で比較できる</span><b>5813<i>件</i></b></div>
+      <div class="stat"><span>2店舗以上で比較できる</span><b>5,813<i>件</i></b></div>
       <div class="stat"><span>プラス商品</span><b>73<i>件</i></b></div>
       <div class="stat"><span>データ更新</span><b>12/3<i>時点</i></b></div>
     </div>
@@ -329,6 +336,7 @@ let DATA = null, ALL = [], BY_ID = new Map();
 const BASE_URL = "https://tjatmbtm-rgb.github.io/kaitori-spread/";
 const PAGE = 60;
 const YEN = n => n.toLocaleString('ja-JP');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const state = {plus:false, cat:'all', q:'', sort:'diff', official:false, both:false, fav:false, shown:PAGE};
 
 const $ = s => document.querySelector(s);
@@ -536,7 +544,7 @@ function filtered(){
 
 function starBtn(p){
   const on = favs.has(p.id);
-  return `<button class="starbtn${on?' on':''}" data-act="star" data-id="${p.id}" aria-pressed="${on?'true':'false'}" aria-label="${p.name}を${on?'キープから外す':'キープする'}">${on?'★':'☆'}</button>`;
+  return `<button class="starbtn${on?' on':''}" data-act="star" data-id="${p.id}" aria-pressed="${on?'true':'false'}" aria-label="${esc(p.name)}を${on?'キープから外す':'キープする'}">${on?'★':'☆'}</button>`;
 }
 
 function cardHTML(p, rank){
@@ -549,18 +557,19 @@ function cardHTML(p, rank){
   const bestP = p.best_price;
   const cmpRows = STORE_KEYS.map(k=>{
     const s = st[k];
-    const nm = `<span class="cn" title="${storeName(k)}">${STORE_SHORT[k]||storeName(k)}</span>`;
+    const nm = `<span class="cn" title="${esc(storeName(k))}">${STORE_SHORT[k]||esc(storeName(k))}</span>`;
     if(!s) return `<div class="cmp-r none">${nm}<span class="cb"></span><span class="cp">—</span></div>`;
     const w = bestP ? Math.max(4, Math.round(s.price / bestP * 100)) : 0;
     return `<div class="cmp-r${s.price===bestP?' best':''}">${nm}<span class="cb"><i style="width:${w}%"></i></span><span class="cp">${YEN(s.price)}<small>円</small></span></div>`;
   }).join('');
   const nStores = p.store_count || Object.keys(st).length;
   const spreadTxt = nStores > 1 ? (gap > 0 ? `最高と最安の差 ${YEN(gap)}円` : '全店同額') : '1店舗のみ';
+  const capParts = [p.brand || '', (p.capacity && !p.name.toUpperCase().includes(p.capacity.toUpperCase())) ? p.capacity : '', p.caution ? '⚠ 要確認' : ''].filter(Boolean);
   const cmpBlock = `<div class="cmp">
       <div class="cmp-head"><span>店舗別 買取価格（${nStores}店舗）</span><span class="sp">${spreadTxt}</span></div>
       ${cmpRows}
     </div>`;
-  const bestBadge = best==='mobile'?'<span class="badge mobile">モバイル一番</span>':(best==='ichome'?'<span class="badge ichome">買取一丁目</span>':`<span class="badge ${best}">${storeName(best)}</span>`);
+  const bestBadge = best==='mobile'?'<span class="badge mobile">モバイル一番</span>':(best==='ichome'?'<span class="badge ichome">買取一丁目</span>':`<span class="badge ${best}">${esc(storeName(best))}</span>`);
   const flags = vsBadge(p) + warnBadgeHTML(p);
   const diffBlock = hasOfficial(p)
     ? `<div class="diff ${plus?'plus':'minus'}"><b>${diffText(p.diff)}</b><small>${plus?'定価より高い':'定価との差'}</small></div>`
@@ -571,12 +580,12 @@ function cardHTML(p, rank){
   const rateRow = hasOfficial(p)
     ? `<div class="rate-row"><div class="bar"><i class="${over?'over':''}" style="width:${rateW}%"></i></div><span>還元率 ${p.rate.toFixed(1)}%</span></div>`
     : '';
-  return `<article class="card ${plus?'plus':''}${on?' kept':''}" tabindex="0" role="button" aria-label="${p.name}の詳細" data-id="${p.id}" data-rank="${rank}" data-diff="${hasOfficial(p)?p.diff:''}" data-rate="${hasOfficial(p)?p.rate:''}" data-price="${hasOfficial(p)?p.official.price:''}" data-gap="${gap===null?'':gap}" data-fav="${on?'1':'0'}">
+  return `<article class="card ${plus?'plus':''}${on?' kept':''}" tabindex="0" role="button" aria-label="${esc(p.name)}の詳細" data-id="${p.id}" data-rank="${rank}" data-diff="${hasOfficial(p)?p.diff:''}" data-rate="${hasOfficial(p)?p.rate:''}" data-price="${hasOfficial(p)?p.official.price:''}" data-gap="${gap===null?'':gap}" data-fav="${on?'1':'0'}">
     <div class="card-top">
       <div class="card-main">
         <div class="tagrow"><span class="rank${rank<=3?' top':''}">#${rank}</span><span class="cat">${catLabel(p)}</span></div>
-        <h2>${p.name}</h2>
-        <div class="cap">${p.brand||''}${(p.capacity && !p.name.toUpperCase().includes(p.capacity.toUpperCase()))?' ・ '+p.capacity:''}${p.caution?' ・ ⚠ 要確認':''}</div>
+        <h2>${esc(p.name)}</h2>
+        <div class="cap">${capParts.map(esc).join(' ・ ')}</div>
       </div>
       <div class="card-side">
         ${starBtn(p)}
@@ -591,7 +600,7 @@ function cardHTML(p, rank){
     ${rateRow}
     ${cmpBlock}
     ${flags?`<div class="flags">${flags}</div>`:''}
-    ${p.caution?`<div class="caution">⚠ ${p.caution_note}</div>`:''}
+    ${p.caution?`<div class="caution">⚠ ${esc(p.caution_note)}</div>`:''}
   </article>`;
 }
 
@@ -599,8 +608,8 @@ function renderVsLine(){
   const multi = ALL.filter(p => (p.store_count||Object.keys(p.stores).length) >= 2);
   const cnt = {};
   for(const p of multi){ cnt[p.best_store] = (cnt[p.best_store]||0)+1; }
-  $('#vsline').innerHTML = `<span>${STORE_KEYS.length}店舗比較 <b>${multi.length}</b>件</span>`
-    + STORE_KEYS.map(k=>`<span>${STORE_ICON[k]||''} ${STORE_SHORT[k]||storeName(k)}が最高 <b>${cnt[k]||0}</b>件</span>`).join('');
+  $('#vsline').innerHTML = `<span>${STORE_KEYS.length}店舗比較 <b>${multi.length.toLocaleString('ja-JP')}</b>件</span>`
+    + STORE_KEYS.map(k=>`<span>${STORE_ICON[k]||''} ${STORE_SHORT[k]||storeName(k)}が最高 <b>${(cnt[k]||0).toLocaleString('ja-JP')}</b>件</span>`).join('');
 }
 
 function buildTabs(){
@@ -667,13 +676,13 @@ function openSheet(p){
   const o=p.official, st=p.stores;
   const storeSec = (k)=>{
     const s=st[k]; const cls = STORE_SEC[k]||'store-i'; const icon = STORE_ICON[k]||'🏪';
-    if(!s) return `<div class="sec ${cls}"><div class="h"><h4>${icon} ${storeName(k)}</h4></div><div class="meta">この商品の取扱は確認できませんでした。</div></div>`;
-    const ded = s.deduction ? `<div class="meta">条件・加減額：<b>${s.deduction}</b></div>` : '';
+    if(!s) return `<div class="sec ${cls}"><div class="h"><h4>${icon} ${esc(storeName(k))}</h4></div><div class="meta">この商品の取扱は確認できませんでした。</div></div>`;
+    const ded = s.deduction ? `<div class="meta">条件・加減額：<b>${esc(s.deduction)}</b></div>` : '';
     return `<div class="sec ${cls}">
-      <div class="h"><h4>${icon} ${storeName(k)}</h4><a href="${STORE_HOST[k]}${s.url}" target="_blank" rel="noopener">価格ページ ↗</a></div>
-      <div class="price-line"><span class="p">${YEN(s.price)}円</span>${s.code?`<span class="badge ${k}">${s.code}</span>`:''}</div>
-      <div class="meta">状態：<b>${s.condition||'新品'}</b>${s.count>1?` ／ 掲載 ${s.count}件`:''}</div>
-      ${(s.conditions&&s.conditions.length>1)?`<div class="meta">条件別：${s.conditions.map(c=>`${c.label} <b>${YEN(c.price)}円</b>`).join(' ／ ')}</div>`:''}
+      <div class="h"><h4>${icon} ${esc(storeName(k))}</h4><a href="${esc(STORE_HOST[k]+s.url)}" target="_blank" rel="noopener">価格ページ ↗</a></div>
+      <div class="price-line"><span class="p">${YEN(s.price)}円</span>${s.code?`<span class="badge ${k}">${esc(s.code)}</span>`:''}</div>
+      <div class="meta">状態：<b>${esc(s.condition||'新品')}</b>${s.count>1?` ／ 掲載 ${s.count}件`:''}</div>
+      ${(s.conditions&&s.conditions.length>1)?`<div class="meta">条件別：${s.conditions.map(c=>`${esc(c.label)} <b>${YEN(c.price)}円</b>`).join(' ／ ')}</div>`:''}
       ${ded}
       <div class="meta">取得：${(DATA.meta.fetched_at||'').replace('T',' ').slice(0,16)}</div>
     </div>`;
@@ -697,9 +706,9 @@ function openSheet(p){
       </div>`;
   const officialSec = hasOfficial(p)
     ? `<div class="sec official">
-        <div class="h"><h4>メーカー公式定価（税込）</h4><a href="${o.source}" target="_blank" rel="noopener">出典 ↗</a></div>
+        <div class="h"><h4>メーカー公式定価（税込）</h4><a href="${esc(o.source)}" target="_blank" rel="noopener">出典 ↗</a></div>
         <div class="big">${YEN(o.price)}円</div>
-        <div class="meta">${o.source_label}／確認日 ${o.checked_at}</div>
+        <div class="meta">${esc(o.source_label)}／確認日 ${esc(o.checked_at)}</div>
       </div>`
     : `<div class="sec official">
         <div class="h"><h4>メーカー公式定価（税込）</h4></div>
@@ -729,7 +738,7 @@ function openSheet(p){
       <button class="act${keepOn?' on':''}" id="sheetKeep" data-act="star" data-id="${p.id}" aria-pressed="${keepOn?'true':'false'}">${keepOn?'★ キープ中':'☆ キープに追加'}</button>
       <button class="act" data-act="copy" data-id="${p.id}">比較をコピー</button>
     </div>
-    ${p.caution?`<div class="note" style="background:#fff6e5;color:#b54708;margin-bottom:10px"><b>⚠ 要確認：</b>${p.caution_note}</div>`:''}
+    ${p.caution?`<div class="note" style="background:#fff6e5;color:#b54708;margin-bottom:10px"><b>⚠ 要確認：</b>${esc(p.caution_note)}</div>`:''}
     <div class="note"><b>この差額は参考値です。</b>カラー（色による減額）、店舗印の有無、付属品・箱の状態、郵送費、在庫状況、相場の変動で実際の買取額は変わります。同じ型番でも容量・モデル・世代が違うと価格は大きく異なります。お申し込み前に各店の最新の買取価格と減額条件をご確認ください。</div>
   `;
   $('#overlay').classList.add('open');
