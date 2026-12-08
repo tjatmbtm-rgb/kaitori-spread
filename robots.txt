@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tjatmbtm-rgb.github.io/kaitori-spread/sitemap.xml
+Sitemap: https://kaitori-spread.pages.dev/sitemap.xml
