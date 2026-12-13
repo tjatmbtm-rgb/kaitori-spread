@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-13T19:16+09:00",
-"fetched_at": "2026-12-13T19:16+09:00",
+"generated_at": "2026-12-13T19:28+09:00",
+"fetched_at": "2026-12-13T19:28+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -16505,76 +16505,6 @@
 ]
 },
 {
-"id": "jan-4549995734546-e841fa",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 18 Pro Max 256GB",
-"capacity": "256GB",
-"official": {
-"price": 239800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 230500,
-"condition": "未開封",
-"deduction": "ブラック-7000,グレイシャー-7000,シルバー-8000",
-"url": "/productDetail/1648/2300",
-"code": "1648"
-},
-"rudeya": {
-"price": 229000,
-"condition": "新品",
-"deduction": "郵送買取 +500円",
-"url": "/product/item/7394",
-"code": "7394",
-"count": 4
-},
-"morimori": {
-"price": 231300,
-"condition": "新品",
-"url": "/category/0301070/product/344310",
-"code": "344310",
-"count": 4
-},
-"mobile": {
-"price": 229000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 229000
-},
-{
-"label": "simfree開封",
-"price": 212500
-}
-],
-"deduction": "ブラック、グレイシャー-5500、\r\nシルバー -6000",
-"url": "/Prod/1/01",
-"code": "S013610",
-"count": 2
-}
-},
-"best_price": 231300,
-"best_store": "morimori",
-"diff": -8500,
-"rate": 96.5,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 2300,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995734546",
-"4549995734591",
-"4549995734645",
-"4549995734690"
-]
-},
-{
 "id": "jan-4549995560114-7ce9f3",
 "category": "ipad",
 "brand": "Apple",
@@ -16737,68 +16667,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549292181623"
-]
-},
-{
-"id": "jan-4549995615388-d4fcb8",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch SE 3 GPS 40mm アルミニウムケース",
-"capacity": "",
-"official": {
-"price": 41800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 31500,
-"condition": "未開封",
-"url": "/productDetail/1377/1945",
-"code": "1377"
-},
-"mobile": {
-"price": 32000,
-"condition": "新品",
-"deduction": "新品未開封 保証開始減額あり",
-"url": "/Prod/2/05",
-"code": "S010677",
-"count": 7
-},
-"rudeya": {
-"price": 32100,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/6241",
-"code": "6241",
-"count": 7
-},
-"morimori": {
-"price": 33000,
-"condition": "新品",
-"url": "/category/0303001/product/303736",
-"code": "303736",
-"count": 7
-}
-},
-"best_price": 33000,
-"best_store": "morimori",
-"diff": -8800,
-"rate": 78.9,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 1500,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995615388",
-"4549995615395",
-"4549995615418",
-"4549995615425",
-"4549995707823",
-"4549995707830",
-"4549995707847"
 ]
 },
 {
@@ -17041,6 +16909,76 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4550719025857"
+]
+},
+{
+"id": "jan-4549995734546-e841fa",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 18 Pro Max 256GB",
+"capacity": "256GB",
+"official": {
+"price": 239800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 230500,
+"condition": "未開封",
+"deduction": "ブラック-7000,グレイシャー-7000,シルバー-8000",
+"url": "/productDetail/1648/2300",
+"code": "1648"
+},
+"rudeya": {
+"price": 229000,
+"condition": "新品",
+"deduction": "郵送買取 +500円",
+"url": "/product/item/7394",
+"code": "7394",
+"count": 4
+},
+"morimori": {
+"price": 230600,
+"condition": "新品",
+"url": "/category/0301070/product/344310",
+"code": "344310",
+"count": 4
+},
+"mobile": {
+"price": 229000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 229000
+},
+{
+"label": "simfree開封",
+"price": 212500
+}
+],
+"deduction": "ブラック、グレイシャー-5500、\r\nシルバー -6000",
+"url": "/Prod/1/01",
+"code": "S013610",
+"count": 2
+}
+},
+"best_price": 230600,
+"best_store": "morimori",
+"diff": -9200,
+"rate": 96.2,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 1600,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995734546",
+"4549995734591",
+"4549995734645",
+"4549995734690"
 ]
 },
 {
@@ -17774,6 +17712,68 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4969929261137"
+]
+},
+{
+"id": "jan-4549995615388-d4fcb8",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch SE 3 GPS 40mm アルミニウムケース",
+"capacity": "",
+"official": {
+"price": 41800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 31500,
+"condition": "未開封",
+"url": "/productDetail/1377/1945",
+"code": "1377"
+},
+"mobile": {
+"price": 32000,
+"condition": "新品",
+"deduction": "新品未開封 保証開始減額あり",
+"url": "/Prod/2/05",
+"code": "S010677",
+"count": 7
+},
+"rudeya": {
+"price": 32100,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/6241",
+"code": "6241",
+"count": 7
+},
+"morimori": {
+"price": 32000,
+"condition": "新品",
+"url": "/category/0303001/product/344601",
+"code": "344601",
+"count": 7
+}
+},
+"best_price": 32100,
+"best_store": "rudeya",
+"diff": -9700,
+"rate": 76.8,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 600,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995615388",
+"4549995615395",
+"4549995615418",
+"4549995615425",
+"4549995707823",
+"4549995707830",
+"4549995707847"
 ]
 },
 {
@@ -18530,112 +18530,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4948872416917"
-]
-},
-{
-"id": "jan-4549995615449-c96b21",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch SE 3 GPS 44mm アルミニウムケース",
-"capacity": "",
-"official": {
-"price": 46800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 35000,
-"condition": "未開封",
-"url": "/productDetail/1379/1947",
-"code": "1379"
-},
-"mobile": {
-"price": 35000,
-"condition": "新品",
-"deduction": "新品未開封 保証開始減額あり",
-"url": "/Prod/2/05",
-"code": "S010681",
-"count": 4
-},
-"rudeya": {
-"price": 35100,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/6239",
-"code": "6239",
-"count": 4
-},
-"morimori": {
-"price": 36800,
-"condition": "新品",
-"url": "/category/0303001/product/303740",
-"code": "303740",
-"count": 4
-}
-},
-"best_price": 36800,
-"best_store": "morimori",
-"diff": -10000,
-"rate": 78.6,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 1800,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995615449",
-"4549995615456",
-"4549995615470",
-"4549995615487"
-]
-},
-{
-"id": "jan-4549995707878-4e4004",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch SE 3 GPSモデル 44mm MJL54J/A [サンドスポーツバンド M/L]",
-"capacity": "",
-"official": {
-"price": 46800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-gpsモデル-スターライト-アルミニウム-サンド-スポーツバンド-m-l-se",
-"source_label": "Apple 公式ストア（税込・型番一致）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 35000,
-"condition": "新品",
-"deduction": "新品未開封 保証開始減額あり",
-"url": "/Prod/2/05",
-"code": "S013910"
-},
-"rudeya": {
-"price": 35100,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7504",
-"code": "7504"
-},
-"morimori": {
-"price": 36800,
-"condition": "新品",
-"url": "/category/0303001/product/344607",
-"code": "344607"
-}
-},
-"best_price": 36800,
-"best_store": "morimori",
-"diff": -10000,
-"rate": 78.6,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 1800,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995707878"
 ]
 },
 {
@@ -19766,6 +19660,65 @@
 ]
 },
 {
+"id": "jan-4549995615449-c96b21",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch SE 3 GPS 44mm アルミニウムケース",
+"capacity": "",
+"official": {
+"price": 46800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 35000,
+"condition": "未開封",
+"url": "/productDetail/1379/1947",
+"code": "1379"
+},
+"mobile": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封 保証開始減額あり",
+"url": "/Prod/2/05",
+"code": "S010681",
+"count": 4
+},
+"rudeya": {
+"price": 35100,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/6239",
+"code": "6239",
+"count": 4
+},
+"morimori": {
+"price": 35000,
+"condition": "新品",
+"url": "/category/0303001/product/303740",
+"code": "303740",
+"count": 4
+}
+},
+"best_price": 35100,
+"best_store": "rudeya",
+"diff": -11700,
+"rate": 75.0,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 100,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995615449",
+"4549995615456",
+"4549995615470",
+"4549995615487"
+]
+},
+{
 "id": "jan-4549995707861-3bb4ae",
 "category": "watch",
 "brand": "Apple",
@@ -19810,6 +19763,53 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995707861"
+]
+},
+{
+"id": "jan-4549995707878-4e4004",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch SE 3 GPSモデル 44mm MJL54J/A [サンドスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 46800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-gpsモデル-スターライト-アルミニウム-サンド-スポーツバンド-m-l-se",
+"source_label": "Apple 公式ストア（税込・型番一致）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 35000,
+"condition": "新品",
+"deduction": "新品未開封 保証開始減額あり",
+"url": "/Prod/2/05",
+"code": "S013910"
+},
+"rudeya": {
+"price": 35100,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7504",
+"code": "7504"
+},
+"morimori": {
+"price": 35000,
+"condition": "新品",
+"url": "/category/0303001/product/344607",
+"code": "344607"
+}
+},
+"best_price": 35100,
+"best_store": "rudeya",
+"diff": -11700,
+"rate": 75.0,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 100,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995707878"
 ]
 },
 {
@@ -21018,76 +21018,6 @@
 ]
 },
 {
-"id": "jan-4549995734744-37a252",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 18 Pro Max 512GB",
-"capacity": "512GB",
-"official": {
-"price": 274800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 261100,
-"condition": "未開封",
-"deduction": "バーガンディ-1500,シルバー-1000",
-"url": "/productDetail/1649/2303",
-"code": "1649"
-},
-"rudeya": {
-"price": 261400,
-"condition": "新品",
-"deduction": "郵送買取 +500円",
-"url": "/product/item/7397",
-"code": "7397",
-"count": 4
-},
-"morimori": {
-"price": 261800,
-"condition": "新品",
-"url": "/category/0301070/product/344315",
-"code": "344315",
-"count": 4
-},
-"mobile": {
-"price": 261000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 261000
-},
-{
-"label": "simfree開封",
-"price": 244000
-}
-],
-"deduction": "シルバー、バーガンディ -1000",
-"url": "/Prod/1/01",
-"code": "S013612",
-"count": 2
-}
-},
-"best_price": 261800,
-"best_store": "morimori",
-"diff": -13000,
-"rate": 95.3,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 800,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995734744",
-"4549995734799",
-"4549995734843",
-"4549995734898"
-]
-},
-{
 "id": "jan-4560330111709-4f99c5",
 "category": "kitchen",
 "brand": "Balmuda",
@@ -21294,6 +21224,76 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4901780586080"
+]
+},
+{
+"id": "jan-4549995734744-37a252",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 18 Pro Max 512GB",
+"capacity": "512GB",
+"official": {
+"price": 274800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 261100,
+"condition": "未開封",
+"deduction": "バーガンディ-1500,シルバー-1000",
+"url": "/productDetail/1649/2303",
+"code": "1649"
+},
+"rudeya": {
+"price": 261400,
+"condition": "新品",
+"deduction": "郵送買取 +500円",
+"url": "/product/item/7397",
+"code": "7397",
+"count": 4
+},
+"morimori": {
+"price": 261200,
+"condition": "新品",
+"url": "/category/0301070/product/344315",
+"code": "344315",
+"count": 4
+},
+"mobile": {
+"price": 261000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 261000
+},
+{
+"label": "simfree開封",
+"price": 244000
+}
+],
+"deduction": "シルバー、バーガンディ -1000",
+"url": "/Prod/1/01",
+"code": "S013612",
+"count": 2
+}
+},
+"best_price": 261400,
+"best_store": "rudeya",
+"diff": -13400,
+"rate": 95.1,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 400,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995734744",
+"4549995734799",
+"4549995734843",
+"4549995734898"
 ]
 },
 {
@@ -21798,76 +21798,6 @@
 ]
 },
 {
-"id": "jan-4549995734942-6f30b7",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 18 Pro Max 1TB",
-"capacity": "1TB",
-"official": {
-"price": 344800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 329800,
-"condition": "未開封",
-"deduction": "バーガンディ-1000,シルバー-3000",
-"url": "/productDetail/1650/2306",
-"code": "1650"
-},
-"rudeya": {
-"price": 330000,
-"condition": "新品",
-"deduction": "郵送買取 +500円",
-"url": "/product/item/7402",
-"code": "7402",
-"count": 4
-},
-"morimori": {
-"price": 330500,
-"condition": "新品",
-"url": "/category/0301070/product/344320",
-"code": "344320",
-"count": 4
-},
-"mobile": {
-"price": 329000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 329000
-},
-{
-"label": "simfree開封",
-"price": 290000
-}
-],
-"deduction": "シルバー -3000、バーガンディ -1000",
-"url": "/Prod/1/01",
-"code": "S013614",
-"count": 2
-}
-},
-"best_price": 330500,
-"best_store": "morimori",
-"diff": -14300,
-"rate": 95.9,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 1500,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995734942",
-"4549995734997",
-"4549995735048",
-"4549995735093"
-]
-},
-{
 "id": "jan-4550556143882-0be316",
 "category": "beauty",
 "brand": "SHARP",
@@ -21972,69 +21902,10 @@
 ]
 },
 {
-"id": "jan-4549995737035-beedd4",
+"id": "jan-4549995737066-49fe59",
 "category": "watch",
 "brand": "Apple",
-"name": "Apple Watch Series 12 GPS 42mm アルミニウムケース",
-"capacity": "",
-"official": {
-"price": 71800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 55000,
-"condition": "未開封",
-"url": "/productDetail/1660/2336",
-"code": "1660"
-},
-"mobile": {
-"price": 55000,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013640",
-"count": 5
-},
-"rudeya": {
-"price": 55100,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7452",
-"code": "7452",
-"count": 5
-},
-"morimori": {
-"price": 57300,
-"condition": "新品",
-"url": "/category/0303001/product/344600",
-"code": "344600",
-"count": 5
-}
-},
-"best_price": 57300,
-"best_store": "morimori",
-"diff": -14500,
-"rate": 79.8,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 2300,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737035",
-"4549995737042",
-"4549995737059",
-"4549995737073",
-"4549995737097"
-]
-},
-{
-"id": "jan-4549995737080-74a913",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 42mm MJEE4X/A [ライトゴールド・サンドスポーツバンド M/L]",
+"name": "Apple Watch Series 12 GPSモデル 42mm MJEC4X/A [ブラック・ブラックスポーツバンド M/L]",
 "capacity": "",
 "official": {
 "price": 71800,
@@ -22047,20 +21918,20 @@
 "price": 55000,
 "condition": "新品",
 "url": "/Prod/2/05",
-"code": "S013641"
+"code": "S013643"
 },
 "rudeya": {
 "price": 55100,
 "condition": "新品",
 "deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7463",
-"code": "7463"
+"url": "/product/item/7458",
+"code": "7458"
 },
 "morimori": {
 "price": 57300,
 "condition": "新品",
-"url": "/category/0303001/product/344598",
-"code": "344598"
+"url": "/category/0303001/product/344599",
+"code": "344599"
 }
 },
 "best_price": 57300,
@@ -22073,7 +21944,53 @@
 "store_spread": 2300,
 "updated_at": "2026-12-13",
 "jans": [
-"4549995737080"
+"4549995737066"
+]
+},
+{
+"id": "jan-4549995737103-bc785d",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch Series 12 GPSモデル 42mm MJEG4X/A [ダークブロンズ・オリーブスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 71800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 55000,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013647"
+},
+"rudeya": {
+"price": 55100,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7451",
+"code": "7451"
+},
+"morimori": {
+"price": 57300,
+"condition": "新品",
+"url": "/category/0303001/product/344597",
+"code": "344597"
+}
+},
+"best_price": 57300,
+"best_store": "morimori",
+"diff": -14500,
+"rate": 79.8,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 2300,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737103"
 ]
 },
 {
@@ -22258,6 +22175,98 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4548736175181"
+]
+},
+{
+"id": "jan-4549995737080-74a913",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch Series 12 GPSモデル 42mm MJEE4X/A [ライトゴールド・サンドスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 71800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 55000,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013641"
+},
+"rudeya": {
+"price": 55100,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7463",
+"code": "7463"
+},
+"morimori": {
+"price": 57200,
+"condition": "新品",
+"url": "/category/0303001/product/344598",
+"code": "344598"
+}
+},
+"best_price": 57200,
+"best_store": "morimori",
+"diff": -14600,
+"rate": 79.7,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 2200,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737080"
+]
+},
+{
+"id": "jan-4549995737127-d4d463",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch Series 12 GPSモデル 46mm MJEJ4X/A [スペースグレイ・ネイビーブルースポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 80800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 62500,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013654"
+},
+"rudeya": {
+"price": 65000,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7456",
+"code": "7456"
+},
+"morimori": {
+"price": 66200,
+"condition": "新品",
+"url": "/category/0303001/product/344592",
+"code": "344592"
+}
+},
+"best_price": 66200,
+"best_store": "morimori",
+"diff": -14600,
+"rate": 81.9,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 3700,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737127"
 ]
 },
 {
@@ -22582,6 +22591,76 @@
 ]
 },
 {
+"id": "jan-4549995734942-6f30b7",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 18 Pro Max 1TB",
+"capacity": "1TB",
+"official": {
+"price": 344800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 329800,
+"condition": "未開封",
+"deduction": "バーガンディ-1000,シルバー-3000",
+"url": "/productDetail/1650/2306",
+"code": "1650"
+},
+"rudeya": {
+"price": 330000,
+"condition": "新品",
+"deduction": "郵送買取 +500円",
+"url": "/product/item/7402",
+"code": "7402",
+"count": 4
+},
+"morimori": {
+"price": 329900,
+"condition": "新品",
+"url": "/category/0301070/product/344320",
+"code": "344320",
+"count": 4
+},
+"mobile": {
+"price": 329000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 329000
+},
+{
+"label": "simfree開封",
+"price": 290000
+}
+],
+"deduction": "シルバー -3000、バーガンディ -1000",
+"url": "/Prod/1/01",
+"code": "S013614",
+"count": 2
+}
+},
+"best_price": 330000,
+"best_store": "rudeya",
+"diff": -14800,
+"rate": 95.7,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 1000,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995734942",
+"4549995734997",
+"4549995735048",
+"4549995735093"
+]
+},
+{
 "id": "jan-4549995732641-4d4525",
 "category": "iphone",
 "brand": "Apple",
@@ -22713,6 +22792,98 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4548736033078"
+]
+},
+{
+"id": "jan-4549995737158-8c7d62",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch Series 12 GPSモデル 46mm MJEN4X/A [ライトゴールド・サンドスポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 80800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 62500,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013649"
+},
+"rudeya": {
+"price": 65000,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7466",
+"code": "7466"
+},
+"morimori": {
+"price": 65700,
+"condition": "新品",
+"url": "/category/0303001/product/344586",
+"code": "344586"
+}
+},
+"best_price": 65700,
+"best_store": "morimori",
+"diff": -15100,
+"rate": 81.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 3200,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737158"
+]
+},
+{
+"id": "jan-4549995737189-ee3ad6",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch Series 12 GPSモデル 46mm MJEU4X/A [ダークブロンズ・オリーブスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 80800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 62500,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013656"
+},
+"rudeya": {
+"price": 65000,
+"condition": "新品",
+"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
+"url": "/product/item/7447",
+"code": "7447"
+},
+"morimori": {
+"price": 65700,
+"condition": "新品",
+"url": "/category/0303001/product/344589",
+"code": "344589"
+}
+},
+"best_price": 65700,
+"best_store": "morimori",
+"diff": -15100,
+"rate": 81.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 3200,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737189"
 ]
 },
 {
@@ -22992,8 +23163,8 @@
 "morimori": {
 "price": 65000,
 "condition": "新品",
-"url": "/category/0303001/product/344587",
-"code": "344587",
+"url": "/category/0303001/product/344590",
+"code": "344590",
 "count": 4
 }
 },
@@ -23011,52 +23182,6 @@
 "4549995737134",
 "4549995737165",
 "4549995737172"
-]
-},
-{
-"id": "jan-4549995737127-d4d463",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 46mm MJEJ4X/A [スペースグレイ・ネイビーブルースポーツバンド M/L]",
-"capacity": "",
-"official": {
-"price": 80800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 62500,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013654"
-},
-"rudeya": {
-"price": 65000,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7456",
-"code": "7456"
-},
-"morimori": {
-"price": 65000,
-"condition": "新品",
-"url": "/category/0303001/product/344592",
-"code": "344592"
-}
-},
-"best_price": 65000,
-"best_store": "rudeya",
-"diff": -15800,
-"rate": 80.4,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 2500,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737127"
 ]
 },
 {
@@ -23086,7 +23211,7 @@
 "code": "7459"
 },
 "morimori": {
-"price": 65000,
+"price": 63000,
 "condition": "新品",
 "url": "/category/0303001/product/344561",
 "code": "344561"
@@ -23103,98 +23228,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995737141"
-]
-},
-{
-"id": "jan-4549995737158-8c7d62",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 46mm MJEN4X/A [ライトゴールド・サンドスポーツバンド S/M]",
-"capacity": "",
-"official": {
-"price": 80800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 62500,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013649"
-},
-"rudeya": {
-"price": 65000,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7466",
-"code": "7466"
-},
-"morimori": {
-"price": 65000,
-"condition": "新品",
-"url": "/category/0303001/product/344586",
-"code": "344586"
-}
-},
-"best_price": 65000,
-"best_store": "rudeya",
-"diff": -15800,
-"rate": 80.4,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 2500,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737158"
-]
-},
-{
-"id": "jan-4549995737189-ee3ad6",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 46mm MJEU4X/A [ダークブロンズ・オリーブスポーツバンド M/L]",
-"capacity": "",
-"official": {
-"price": 80800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 62500,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013656"
-},
-"rudeya": {
-"price": 65000,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7447",
-"code": "7447"
-},
-"morimori": {
-"price": 65000,
-"condition": "新品",
-"url": "/category/0303001/product/344589",
-"code": "344589"
-}
-},
-"best_price": 65000,
-"best_store": "rudeya",
-"diff": -15800,
-"rate": 80.4,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 2500,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737189"
 ]
 },
 {
@@ -24220,10 +24253,10 @@
 ]
 },
 {
-"id": "jan-4549995737066-49fe59",
+"id": "jan-4549995737035-beedd4",
 "category": "watch",
 "brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 42mm MJEC4X/A [ブラック・ブラックスポーツバンド M/L]",
+"name": "Apple Watch Series 12 GPS 42mm アルミニウムケース",
 "capacity": "",
 "official": {
 "price": 71800,
@@ -24232,24 +24265,33 @@
 "checked_at": "2026-12-13"
 },
 "stores": {
+"ichome": {
+"price": 55000,
+"condition": "未開封",
+"url": "/productDetail/1660/2336",
+"code": "1660"
+},
 "mobile": {
 "price": 55000,
 "condition": "新品",
 "url": "/Prod/2/05",
-"code": "S013643"
+"code": "S013640",
+"count": 5
 },
 "rudeya": {
 "price": 55100,
 "condition": "新品",
 "deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7458",
-"code": "7458"
+"url": "/product/item/7452",
+"code": "7452",
+"count": 5
 },
 "morimori": {
 "price": 55000,
 "condition": "新品",
-"url": "/category/0303001/product/344599",
-"code": "344599"
+"url": "/category/0303001/product/344596",
+"code": "344596",
+"count": 5
 }
 },
 "best_price": 55100,
@@ -24258,57 +24300,15 @@
 "rate": 76.7,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
+"store_count": 4,
 "store_spread": 100,
 "updated_at": "2026-12-13",
 "jans": [
-"4549995737066"
-]
-},
-{
-"id": "jan-4549995737103-bc785d",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch Series 12 GPSモデル 42mm MJEG4X/A [ダークブロンズ・オリーブスポーツバンド M/L]",
-"capacity": "",
-"official": {
-"price": 71800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 55000,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013647"
-},
-"rudeya": {
-"price": 55100,
-"condition": "新品",
-"deduction": "未開封新品のみ買取可。アップルストアのバンドカスタム品買取不可。型番、JAN要確認。 外箱ヘコミ及び汚れ-2000円～",
-"url": "/product/item/7451",
-"code": "7451"
-},
-"morimori": {
-"price": 55000,
-"condition": "新品",
-"url": "/category/0303001/product/344597",
-"code": "344597"
-}
-},
-"best_price": 55100,
-"best_store": "rudeya",
-"diff": -16700,
-"rate": 76.7,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 100,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737103"
+"4549995737035",
+"4549995737042",
+"4549995737059",
+"4549995737073",
+"4549995737097"
 ]
 },
 {
@@ -24442,75 +24442,6 @@
 ]
 },
 {
-"id": "jan-4549995649154-b73a9e",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 17 256GB",
-"capacity": "256GB",
-"official": {
-"price": 159800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 141000,
-"condition": "未開封",
-"url": "/productDetail/1365/1909",
-"code": "1365"
-},
-"rudeya": {
-"price": 141000,
-"condition": "新品",
-"deduction": "郵送買取 +300円",
-"url": "/product/item/6271",
-"code": "6271",
-"count": 5
-},
-"morimori": {
-"price": 143000,
-"condition": "新品",
-"url": "/category/0301063/product/299603",
-"code": "299603",
-"count": 5
-},
-"mobile": {
-"price": 141000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 141000
-},
-{
-"label": "simfree開封",
-"price": 118000
-}
-],
-"url": "/Prod/1/01",
-"code": "S010645",
-"count": 2
-}
-},
-"best_price": 143000,
-"best_store": "morimori",
-"diff": -16800,
-"rate": 89.5,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 2000,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995649154",
-"4549995649161",
-"4549995649178",
-"4549995649185",
-"4549995649192"
-]
-},
-{
 "id": "jan-4969929260307-77472a",
 "category": "other",
 "brand": "BOSE",
@@ -24641,6 +24572,75 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549980652923"
+]
+},
+{
+"id": "jan-4549995649154-b73a9e",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 17 256GB",
+"capacity": "256GB",
+"official": {
+"price": 159800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 141000,
+"condition": "未開封",
+"url": "/productDetail/1365/1909",
+"code": "1365"
+},
+"rudeya": {
+"price": 141000,
+"condition": "新品",
+"deduction": "郵送買取 +300円",
+"url": "/product/item/6271",
+"code": "6271",
+"count": 5
+},
+"morimori": {
+"price": 142500,
+"condition": "新品",
+"url": "/category/0301063/product/299603",
+"code": "299603",
+"count": 5
+},
+"mobile": {
+"price": 141000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 141000
+},
+{
+"label": "simfree開封",
+"price": 118000
+}
+],
+"url": "/Prod/1/01",
+"code": "S010645",
+"count": 2
+}
+},
+"best_price": 142500,
+"best_store": "morimori",
+"diff": -17300,
+"rate": 89.2,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 1500,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995649154",
+"4549995649161",
+"4549995649178",
+"4549995649185",
+"4549995649192"
 ]
 },
 {
@@ -25585,7 +25585,7 @@
 "code": "1378"
 },
 "morimori": {
-"price": 30000,
+"price": 31500,
 "condition": "新品",
 "url": "/category/0303001/product/303744",
 "code": "303744",
@@ -25599,7 +25599,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1500,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995618761",
@@ -26297,7 +26297,7 @@
 "code": "1380"
 },
 "morimori": {
-"price": 34000,
+"price": 35000,
 "condition": "新品",
 "url": "/category/0303001/product/303747",
 "code": "303747",
@@ -26311,7 +26311,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1000,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995619003",
@@ -26496,76 +26496,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995707939"
-]
-},
-{
-"id": "jan-4549995734225-0b2c9e",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 18 Pro 1TB",
-"capacity": "1TB",
-"official": {
-"price": 324800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 302600,
-"condition": "未開封",
-"deduction": "ブラック,グレイシャー,シルバー-7000",
-"url": "/productDetail/1654/2318",
-"code": "1654"
-},
-"rudeya": {
-"price": 295900,
-"condition": "新品",
-"deduction": "郵送買取 +500円",
-"url": "/product/item/7418",
-"code": "7418",
-"count": 4
-},
-"morimori": {
-"price": 303600,
-"condition": "新品",
-"url": "/category/0301069/product/344296",
-"code": "344296",
-"count": 4
-},
-"mobile": {
-"price": 302000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 302000
-},
-{
-"label": "simfree開封",
-"price": 257000
-}
-],
-"deduction": "シルバー、グレイシャー、ブラック -7000",
-"url": "/Prod/1/01",
-"code": "S013606",
-"count": 2
-}
-},
-"best_price": 303600,
-"best_store": "morimori",
-"diff": -21200,
-"rate": 93.5,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 7700,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995734225",
-"4549995734232",
-"4549995734249",
-"4549995734256"
 ]
 },
 {
@@ -27088,6 +27018,76 @@
 ]
 },
 {
+"id": "jan-4549995734225-0b2c9e",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 18 Pro 1TB",
+"capacity": "1TB",
+"official": {
+"price": 324800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-18-pro",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 302600,
+"condition": "未開封",
+"deduction": "ブラック,グレイシャー,シルバー-7000",
+"url": "/productDetail/1654/2318",
+"code": "1654"
+},
+"rudeya": {
+"price": 295900,
+"condition": "新品",
+"deduction": "郵送買取 +500円",
+"url": "/product/item/7418",
+"code": "7418",
+"count": 4
+},
+"morimori": {
+"price": 302700,
+"condition": "新品",
+"url": "/category/0301069/product/344296",
+"code": "344296",
+"count": 4
+},
+"mobile": {
+"price": 302000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 302000
+},
+{
+"label": "simfree開封",
+"price": 257000
+}
+],
+"deduction": "シルバー、グレイシャー、ブラック -7000",
+"url": "/Prod/1/01",
+"code": "S013606",
+"count": 2
+}
+},
+"best_price": 302700,
+"best_store": "morimori",
+"diff": -22100,
+"rate": 93.2,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 6800,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995734225",
+"4549995734232",
+"4549995734249",
+"4549995734256"
+]
+},
+{
 "id": "jan-4548736140837-43996d",
 "category": "audio",
 "brand": "SONY",
@@ -27183,98 +27183,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4550719152652"
-]
-},
-{
-"id": "jan-0840353962095-ee9a89",
-"category": "watch",
-"brand": "",
-"name": "Pixel Watch 5 Wi-Fiモデル 41mm GA10900-US",
-"capacity": "",
-"official": {
-"price": 62800,
-"source": "https://store.google.com/jp/product/pixel_watch_5",
-"source_label": "Google Store価格",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 40000,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013427"
-},
-"rudeya": {
-"price": 39000,
-"condition": "新品",
-"deduction": "店舗印あり買取不可",
-"url": "/product/item/7276",
-"code": "7276"
-},
-"morimori": {
-"price": 40300,
-"condition": "新品",
-"url": "/category/0303020/product/344612",
-"code": "344612"
-}
-},
-"best_price": 40300,
-"best_store": "morimori",
-"diff": -22500,
-"rate": 64.2,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 1300,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353962095"
-]
-},
-{
-"id": "jan-0840353961920-45c9bd",
-"category": "watch",
-"brand": "",
-"name": "Pixel Watch 5 Wi-Fiモデル 41mm GA11567-US",
-"capacity": "",
-"official": {
-"price": 62800,
-"source": "https://store.google.com/jp/product/pixel_watch_5",
-"source_label": "Google Store価格",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"mobile": {
-"price": 40000,
-"condition": "新品",
-"url": "/Prod/2/05",
-"code": "S013425"
-},
-"rudeya": {
-"price": 39000,
-"condition": "新品",
-"deduction": "店舗印あり買取不可",
-"url": "/product/item/7278",
-"code": "7278"
-},
-"morimori": {
-"price": 40300,
-"condition": "新品",
-"url": "/category/0303020/product/344614",
-"code": "344614"
-}
-},
-"best_price": 40300,
-"best_store": "morimori",
-"diff": -22500,
-"rate": 64.2,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 1300,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353961920"
 ]
 },
 {
@@ -27632,6 +27540,52 @@
 ]
 },
 {
+"id": "jan-0840353962095-ee9a89",
+"category": "watch",
+"brand": "",
+"name": "Pixel Watch 5 Wi-Fiモデル 41mm GA10900-US",
+"capacity": "",
+"official": {
+"price": 62800,
+"source": "https://store.google.com/jp/product/pixel_watch_5",
+"source_label": "Google Store価格",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 40000,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013427"
+},
+"rudeya": {
+"price": 39000,
+"condition": "新品",
+"deduction": "店舗印あり買取不可",
+"url": "/product/item/7276",
+"code": "7276"
+},
+"morimori": {
+"price": 39000,
+"condition": "新品",
+"url": "/category/0303020/product/344612",
+"code": "344612"
+}
+},
+"best_price": 40000,
+"best_store": "mobile",
+"diff": -22800,
+"rate": 63.7,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 1000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353962095"
+]
+},
+{
 "id": "jan-0840353962057-9c02c0",
 "category": "watch",
 "brand": "",
@@ -27675,6 +27629,52 @@
 "updated_at": "2026-12-13",
 "jans": [
 "0840353962057"
+]
+},
+{
+"id": "jan-0840353961920-45c9bd",
+"category": "watch",
+"brand": "",
+"name": "Pixel Watch 5 Wi-Fiモデル 41mm GA11567-US",
+"capacity": "",
+"official": {
+"price": 62800,
+"source": "https://store.google.com/jp/product/pixel_watch_5",
+"source_label": "Google Store価格",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"mobile": {
+"price": 40000,
+"condition": "新品",
+"url": "/Prod/2/05",
+"code": "S013425"
+},
+"rudeya": {
+"price": 39000,
+"condition": "新品",
+"deduction": "店舗印あり買取不可",
+"url": "/product/item/7278",
+"code": "7278"
+},
+"morimori": {
+"price": 39000,
+"condition": "新品",
+"url": "/category/0303020/product/344614",
+"code": "344614"
+}
+},
+"best_price": 40000,
+"best_store": "mobile",
+"diff": -22800,
+"rate": 63.7,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 1000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353961920"
 ]
 },
 {
@@ -27796,7 +27796,7 @@
 "code": "7282"
 },
 "morimori": {
-"price": 45000,
+"price": 44000,
 "condition": "新品",
 "url": "/category/0303020/product/344611",
 "code": "344611"
@@ -27809,7 +27809,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 0,
+"store_spread": 1000,
 "updated_at": "2026-12-13",
 "jans": [
 "0840353962170"
@@ -28233,6 +28233,65 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995664669"
+]
+},
+{
+"id": "jan-0840353926554-5fb699",
+"category": "android",
+"brand": "Google",
+"name": "Google Pixel 10 256GB",
+"capacity": "256GB",
+"official": {
+"price": 143900,
+"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
+"source_label": "Google公式ブログ（Google Store価格）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 98000,
+"condition": "未開封",
+"url": "/productDetail/1343/1863",
+"code": "1343"
+},
+"mobile": {
+"price": 98000,
+"condition": "新品",
+"deduction": "キャリア版sim ロック解除同額\r\n未開封品\r\n△-5000",
+"url": "/Prod/1/13",
+"code": "S010594",
+"count": 3
+},
+"rudeya": {
+"price": 98000,
+"condition": "新品",
+"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
+"url": "/product/item/6109",
+"code": "6109",
+"count": 4
+},
+"morimori": {
+"price": 120000,
+"condition": "新品",
+"url": "/category/0304001/product/299529",
+"code": "299529",
+"count": 4
+}
+},
+"best_price": 120000,
+"best_store": "morimori",
+"diff": -23900,
+"rate": 83.4,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 22000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353926554",
+"0840353926561",
+"0840353926578",
+"0840353926660"
 ]
 },
 {
@@ -32491,39 +32550,6 @@
 ]
 },
 {
-"id": "jan-4549995737271-11316c",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJFX4X/A [スペースグレイ・ネイビーブルースポーツバンド S/M]",
-"capacity": "",
-"official": {
-"price": 89800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"morimori": {
-"price": 55100,
-"condition": "新品",
-"url": "/category/0303001/product/350520",
-"code": "350520"
-}
-},
-"best_price": 55100,
-"best_store": "morimori",
-"diff": -34700,
-"rate": 61.4,
-"caution": false,
-"caution_note": "",
-"store_count": 1,
-"store_spread": 0,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737271"
-]
-},
-{
 "id": "jan-5025155113684-9d45e3",
 "category": "beauty",
 "brand": "Dyson",
@@ -32563,6 +32589,39 @@
 ]
 },
 {
+"id": "jan-4549995737271-11316c",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJFX4X/A [スペースグレイ・ネイビーブルースポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 89800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"morimori": {
+"price": 55000,
+"condition": "新品",
+"url": "/category/0303001/product/350520",
+"code": "350520"
+}
+},
+"best_price": 55000,
+"best_store": "morimori",
+"diff": -34800,
+"rate": 61.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737271"
+]
+},
+{
 "id": "jan-4549995737288-af532c",
 "category": "watch",
 "brand": "Apple",
@@ -32593,6 +32652,39 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995737288"
+]
+},
+{
+"id": "jan-4549995737295-4253ef",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJG04X/A [ブラック・ブラックスポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 89800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"morimori": {
+"price": 55000,
+"condition": "新品",
+"url": "/category/0303001/product/350519",
+"code": "350519"
+}
+},
+"best_price": 55000,
+"best_store": "morimori",
+"diff": -34800,
+"rate": 61.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737295"
 ]
 },
 {
@@ -33157,39 +33249,6 @@
 ]
 },
 {
-"id": "jan-4549995737370-7dd855",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJG84X/A [ブラック・ブラックスポーツバンド S/M]",
-"capacity": "",
-"official": {
-"price": 98800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"morimori": {
-"price": 62100,
-"condition": "新品",
-"url": "/category/0303001/product/350528",
-"code": "350528"
-}
-},
-"best_price": 62100,
-"best_store": "morimori",
-"diff": -36700,
-"rate": 62.9,
-"caution": false,
-"caution_note": "",
-"store_count": 1,
-"store_spread": 0,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737370"
-]
-},
-{
 "id": "jan-4549292241587-3f0076",
 "category": "camera",
 "brand": "",
@@ -33383,6 +33442,39 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995737363"
+]
+},
+{
+"id": "jan-4549995737370-7dd855",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJG84X/A [ブラック・ブラックスポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 98800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"morimori": {
+"price": 62000,
+"condition": "新品",
+"url": "/category/0303001/product/350528",
+"code": "350528"
+}
+},
+"best_price": 62000,
+"best_store": "morimori",
+"diff": -36800,
+"rate": 62.8,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-13",
+"jans": [
+"4549995737370"
 ]
 },
 {
@@ -35810,39 +35902,6 @@
 ]
 },
 {
-"id": "jan-4549995737295-4253ef",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJG04X/A [ブラック・ブラックスポーツバンド S/M]",
-"capacity": "",
-"official": {
-"price": 89800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"morimori": {
-"price": 45100,
-"condition": "新品",
-"url": "/category/0303001/product/350519",
-"code": "350519"
-}
-},
-"best_price": 45100,
-"best_store": "morimori",
-"diff": -44700,
-"rate": 50.2,
-"caution": false,
-"caution_note": "",
-"store_count": 1,
-"store_spread": 0,
-"updated_at": "2026-12-13",
-"jans": [
-"4549995737295"
-]
-},
-{
 "id": "jan-4549995675993-703458",
 "category": "mac",
 "brand": "MAC",
@@ -36115,65 +36174,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995662092"
-]
-},
-{
-"id": "jan-0840353926554-5fb699",
-"category": "android",
-"brand": "Google",
-"name": "Google Pixel 10 256GB",
-"capacity": "256GB",
-"official": {
-"price": 143900,
-"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
-"source_label": "Google公式ブログ（Google Store価格）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 98000,
-"condition": "未開封",
-"url": "/productDetail/1343/1863",
-"code": "1343"
-},
-"mobile": {
-"price": 98000,
-"condition": "新品",
-"deduction": "キャリア版sim ロック解除同額\r\n未開封品\r\n△-5000",
-"url": "/Prod/1/13",
-"code": "S010594",
-"count": 3
-},
-"rudeya": {
-"price": 98000,
-"condition": "新品",
-"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
-"url": "/product/item/6109",
-"code": "6109",
-"count": 4
-},
-"morimori": {
-"price": 98100,
-"condition": "新品",
-"url": "/category/0304001/product/299530",
-"code": "299530",
-"count": 4
-}
-},
-"best_price": 98100,
-"best_store": "morimori",
-"diff": -45800,
-"rate": 68.2,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 100,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353926554",
-"0840353926561",
-"0840353926578",
-"0840353926660"
 ]
 },
 {
@@ -36656,6 +36656,59 @@
 "4549995431650",
 "4549995431704",
 "4549995431759"
+]
+},
+{
+"id": "jan-0840353927292-c9b540",
+"category": "android",
+"brand": "Google",
+"name": "Google Pixel 10 Pro XL 512GB",
+"capacity": "512GB",
+"official": {
+"price": 212900,
+"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
+"source_label": "Google公式ブログ（Google Store価格）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 163500,
+"condition": "未開封",
+"url": "/productDetail/1347/1867",
+"code": "1347"
+},
+"mobile": {
+"price": 163500,
+"condition": "新品",
+"deduction": "キャリア版sim ロック解除同額\r\n未開封品\r\n△-5000",
+"url": "/Prod/1/13",
+"code": "S010613"
+},
+"rudeya": {
+"price": 135000,
+"condition": "新品",
+"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
+"url": "/product/item/6114",
+"code": "6114"
+},
+"morimori": {
+"price": 165500,
+"condition": "新品",
+"url": "/category/0304001/product/303176",
+"code": "303176"
+}
+},
+"best_price": 165500,
+"best_store": "morimori",
+"diff": -47400,
+"rate": 77.7,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 30500,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353927292"
 ]
 },
 {
@@ -37193,59 +37246,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995657043"
-]
-},
-{
-"id": "jan-0840353927292-c9b540",
-"category": "android",
-"brand": "Google",
-"name": "Google Pixel 10 Pro XL 512GB",
-"capacity": "512GB",
-"official": {
-"price": 212900,
-"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
-"source_label": "Google公式ブログ（Google Store価格）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 163500,
-"condition": "未開封",
-"url": "/productDetail/1347/1867",
-"code": "1347"
-},
-"mobile": {
-"price": 163500,
-"condition": "新品",
-"deduction": "キャリア版sim ロック解除同額\r\n未開封品\r\n△-5000",
-"url": "/Prod/1/13",
-"code": "S010613"
-},
-"rudeya": {
-"price": 135000,
-"condition": "新品",
-"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
-"url": "/product/item/6114",
-"code": "6114"
-},
-"morimori": {
-"price": 163500,
-"condition": "新品",
-"url": "/category/0304001/product/303176",
-"code": "303176"
-}
-},
-"best_price": 163500,
-"best_store": "ichome",
-"diff": -49400,
-"rate": 76.8,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 28500,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353927292"
 ]
 },
 {
@@ -38383,10 +38383,10 @@
 "count": 4
 },
 "morimori": {
-"price": 139500,
+"price": 140000,
 "condition": "新品",
-"url": "/category/0304001/product/299539",
-"code": "299539",
+"url": "/category/0304001/product/303175",
+"code": "303175",
 "count": 4
 }
 },
@@ -39284,65 +39284,6 @@
 ]
 },
 {
-"id": "jan-0840353949997-699f63",
-"category": "android",
-"brand": "Google",
-"name": "Google Pixel 10a 256GB",
-"capacity": "256GB",
-"official": {
-"price": 143900,
-"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
-"source_label": "Google公式ブログ（Google Store価格）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 86000,
-"condition": "未開封",
-"url": "/productDetail/1479/2118",
-"code": "1479"
-},
-"mobile": {
-"price": 80000,
-"condition": "新品",
-"deduction": "キャリア版sim ロック解除同額/\r\nネットワーク制限△買取不可",
-"url": "/Prod/1/13",
-"code": "S012382",
-"count": 4
-},
-"rudeya": {
-"price": 80000,
-"condition": "新品",
-"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
-"url": "/product/item/6911",
-"code": "6911",
-"count": 4
-},
-"morimori": {
-"price": 86100,
-"condition": "新品",
-"url": "/category/0304001/product/331570",
-"code": "331570",
-"count": 4
-}
-},
-"best_price": 86100,
-"best_store": "morimori",
-"diff": -57800,
-"rate": 59.8,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 6100,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353949997",
-"0840353950054",
-"0840353950115",
-"0840353954168"
-]
-},
-{
 "id": "jan-0840353957749-595389",
 "category": "android",
 "brand": "Google",
@@ -39445,6 +39386,65 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549995676020"
+]
+},
+{
+"id": "jan-0840353949997-699f63",
+"category": "android",
+"brand": "Google",
+"name": "Google Pixel 10a 256GB",
+"capacity": "256GB",
+"official": {
+"price": 143900,
+"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
+"source_label": "Google公式ブログ（Google Store価格）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 86000,
+"condition": "未開封",
+"url": "/productDetail/1479/2118",
+"code": "1479"
+},
+"mobile": {
+"price": 80000,
+"condition": "新品",
+"deduction": "キャリア版sim ロック解除同額/\r\nネットワーク制限△買取不可",
+"url": "/Prod/1/13",
+"code": "S012382",
+"count": 4
+},
+"rudeya": {
+"price": 80000,
+"condition": "新品",
+"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
+"url": "/product/item/6911",
+"code": "6911",
+"count": 4
+},
+"morimori": {
+"price": 84000,
+"condition": "新品",
+"url": "/category/0304001/product/331576",
+"code": "331576",
+"count": 4
+}
+},
+"best_price": 86000,
+"best_store": "ichome",
+"diff": -57900,
+"rate": 59.8,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 6000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353949997",
+"0840353950054",
+"0840353950115",
+"0840353954168"
 ]
 },
 {
@@ -40512,50 +40512,6 @@
 "jans": []
 },
 {
-"id": "jan-4986773256898-90b636",
-"category": "android",
-"brand": "Samsung",
-"name": "Galaxy S26 Ultra SM-S948Q 12G+256G SIMフリー",
-"capacity": "",
-"official": {
-"price": 218900,
-"source": "https://news.samsung.com/jp/galaxy-s26-onsale",
-"source_label": "メーカー公式価格",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 145000,
-"condition": "新品未開封",
-"url": "/productDetail/1466/2105",
-"code": "1466"
-},
-"morimori": {
-"price": 155000,
-"condition": "新品",
-"url": "/category/0304012/product/328962",
-"code": "328962",
-"count": 2
-}
-},
-"best_price": 155000,
-"best_store": "morimori",
-"diff": -63900,
-"rate": 70.8,
-"caution": false,
-"caution_note": "",
-"store_count": 2,
-"store_spread": 10000,
-"updated_at": "2026-12-13",
-"jans": [
-"4986773256898",
-"4986773256928",
-"4986773256959",
-"4986773256980",
-"4986773257048"
-]
-},
-{
 "id": "jan-4571411198045-8b9c7e",
 "category": "av",
 "brand": "Anker",
@@ -41438,6 +41394,50 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4960759911049"
+]
+},
+{
+"id": "jan-4986773256898-90b636",
+"category": "android",
+"brand": "Samsung",
+"name": "Galaxy S26 Ultra SM-S948Q 12G+256G SIMフリー",
+"capacity": "",
+"official": {
+"price": 218900,
+"source": "https://news.samsung.com/jp/galaxy-s26-onsale",
+"source_label": "メーカー公式価格",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 145000,
+"condition": "新品未開封",
+"url": "/productDetail/1466/2105",
+"code": "1466"
+},
+"morimori": {
+"price": 150500,
+"condition": "新品",
+"url": "/category/0304012/product/328962",
+"code": "328962",
+"count": 2
+}
+},
+"best_price": 150500,
+"best_store": "morimori",
+"diff": -68400,
+"rate": 68.8,
+"caution": false,
+"caution_note": "",
+"store_count": 2,
+"store_spread": 5500,
+"updated_at": "2026-12-13",
+"jans": [
+"4986773256898",
+"4986773256928",
+"4986773256959",
+"4986773256980",
+"4986773257048"
 ]
 },
 {
@@ -43340,8 +43340,8 @@
 "morimori": {
 "price": 143100,
 "condition": "新品",
-"url": "/category/0301064/product/299615",
-"code": "299615",
+"url": "/category/0301064/product/299616",
+"code": "299616",
 "count": 4
 },
 "mobile": {
@@ -44947,6 +44947,55 @@
 ]
 },
 {
+"id": "jan-0840353924635-607b38",
+"category": "android",
+"brand": "Google",
+"name": "Google Pixel 10 Pro Fold 256GB",
+"capacity": "256GB",
+"official": {
+"price": 267500,
+"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
+"source_label": "Google公式ブログ（Google Store価格）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 161000,
+"condition": "未開封",
+"url": "/productDetail/1348/1868",
+"code": "1348"
+},
+"rudeya": {
+"price": 160000,
+"condition": "新品",
+"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
+"url": "/product/item/6130",
+"code": "6130",
+"count": 2
+},
+"morimori": {
+"price": 172000,
+"condition": "新品",
+"url": "/category/0304001/product/299542",
+"code": "299542",
+"count": 2
+}
+},
+"best_price": 172000,
+"best_store": "morimori",
+"diff": -95500,
+"rate": 64.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 12000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353924635",
+"0840353924680"
+]
+},
+{
 "id": "jan-4548736038431-fa058e",
 "category": "camera",
 "brand": "",
@@ -45409,6 +45458,52 @@
 ]
 },
 {
+"id": "jan-0840353924222-83a142",
+"category": "android",
+"brand": "Google",
+"name": "Google Pixel 10 Pro Fold 512GB",
+"capacity": "512GB",
+"official": {
+"price": 287500,
+"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
+"source_label": "Google公式ブログ（Google Store価格）",
+"checked_at": "2026-12-13"
+},
+"stores": {
+"ichome": {
+"price": 181000,
+"condition": "未開封",
+"url": "/productDetail/1349/1869",
+"code": "1349"
+},
+"rudeya": {
+"price": 175000,
+"condition": "新品",
+"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
+"url": "/product/item/6108",
+"code": "6108"
+},
+"morimori": {
+"price": 182000,
+"condition": "新品",
+"url": "/category/0304001/product/303868",
+"code": "303868"
+}
+},
+"best_price": 182000,
+"best_store": "morimori",
+"diff": -105500,
+"rate": 63.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 7000,
+"updated_at": "2026-12-13",
+"jans": [
+"0840353924222"
+]
+},
+{
 "id": "jan-4549292223156-c39dde",
 "category": "camera",
 "brand": "Canon",
@@ -45452,101 +45547,6 @@
 "updated_at": "2026-12-13",
 "jans": [
 "4549292223156"
-]
-},
-{
-"id": "jan-0840353924635-607b38",
-"category": "android",
-"brand": "Google",
-"name": "Google Pixel 10 Pro Fold 256GB",
-"capacity": "256GB",
-"official": {
-"price": 267500,
-"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
-"source_label": "Google公式ブログ（Google Store価格）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 161000,
-"condition": "未開封",
-"url": "/productDetail/1348/1868",
-"code": "1348"
-},
-"rudeya": {
-"price": 160000,
-"condition": "新品",
-"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
-"url": "/product/item/6130",
-"code": "6130",
-"count": 2
-},
-"morimori": {
-"price": 161000,
-"condition": "新品",
-"url": "/category/0304001/product/299542",
-"code": "299542",
-"count": 2
-}
-},
-"best_price": 161000,
-"best_store": "ichome",
-"diff": -106500,
-"rate": 60.2,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 1000,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353924635",
-"0840353924680"
-]
-},
-{
-"id": "jan-0840353924222-83a142",
-"category": "android",
-"brand": "Google",
-"name": "Google Pixel 10 Pro Fold 512GB",
-"capacity": "512GB",
-"official": {
-"price": 287500,
-"source": "https://blog.google/intl/ja-jp/products/devices-services/google-pixel-10-pro-xl/",
-"source_label": "Google公式ブログ（Google Store価格）",
-"checked_at": "2026-12-13"
-},
-"stores": {
-"ichome": {
-"price": 181000,
-"condition": "未開封",
-"url": "/productDetail/1349/1869",
-"code": "1349"
-},
-"rudeya": {
-"price": 175000,
-"condition": "新品",
-"deduction": "未開封品のみ。IMEIの判定結果が「〇」または「-」の商品のみ買取可能です。 キャリア版は買取対象外です。 偽物が発見された場合、警察に通報いたします。",
-"url": "/product/item/6108",
-"code": "6108"
-},
-"morimori": {
-"price": 181000,
-"condition": "新品",
-"url": "/category/0304001/product/303868",
-"code": "303868"
-}
-},
-"best_price": 181000,
-"best_store": "ichome",
-"diff": -106500,
-"rate": 63.0,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 6000,
-"updated_at": "2026-12-13",
-"jans": [
-"0840353924222"
 ]
 },
 {
@@ -55614,20 +55614,20 @@
 "code": "S009537"
 },
 "morimori": {
-"price": 15100,
+"price": 15000,
 "condition": "新品",
 "url": "/category/0304003/product/318750",
 "code": "318750"
 }
 },
-"best_price": 15100,
-"best_store": "morimori",
+"best_price": 15000,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549046143457"
@@ -55653,20 +55653,20 @@
 "code": "S009538"
 },
 "morimori": {
-"price": 15100,
+"price": 15000,
 "condition": "新品",
 "url": "/category/0304003/product/318749",
 "code": "318749"
 }
 },
-"best_price": 15100,
-"best_store": "morimori",
+"best_price": 15000,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549046143464"
@@ -65087,8 +65087,8 @@
 "morimori": {
 "price": 45100,
 "condition": "新品",
-"url": "/category/0303001/product/303772",
-"code": "303772",
+"url": "/category/0303001/product/303767",
+"code": "303767",
 "count": 8
 }
 },
@@ -65196,10 +65196,10 @@
 "code": "1382"
 },
 "morimori": {
-"price": 40000,
+"price": 45000,
 "condition": "新品",
-"url": "/category/0303001/product/303790",
-"code": "303790",
+"url": "/category/0303001/product/303788",
+"code": "303788",
 "count": 8
 }
 },
@@ -65210,7 +65210,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 5000,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995625837",
@@ -65373,7 +65373,7 @@
 "code": "1384"
 },
 "morimori": {
-"price": 47000,
+"price": 50000,
 "condition": "新品",
 "url": "/category/0303001/product/303798",
 "code": "303798",
@@ -65387,7 +65387,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 3000,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995626599",
@@ -110873,20 +110873,20 @@
 "code": "S009630"
 },
 "morimori": {
-"price": 17100,
+"price": 17000,
 "condition": "新品",
 "url": "/category/0304/product/282917",
 "code": "282917"
 }
 },
-"best_price": 17100,
+"best_price": 17000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 3100,
+"store_spread": 3000,
 "updated_at": "2026-12-13",
 "jans": [
 "4580527850907"
@@ -110912,20 +110912,20 @@
 "code": "S009629"
 },
 "morimori": {
-"price": 17100,
+"price": 17000,
 "condition": "新品",
 "url": "/category/0304/product/282918",
 "code": "282918"
 }
 },
-"best_price": 17100,
+"best_price": 17000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 3100,
+"store_spread": 3000,
 "updated_at": "2026-12-13",
 "jans": [
 "4580527850914"
@@ -110951,20 +110951,20 @@
 "code": "S009628"
 },
 "morimori": {
-"price": 17100,
+"price": 17000,
 "condition": "新品",
 "url": "/category/0304/product/282916",
 "code": "282916"
 }
 },
-"best_price": 17100,
+"best_price": 17000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 3100,
+"store_spread": 3000,
 "updated_at": "2026-12-13",
 "jans": [
 "4580527850891"
@@ -118498,20 +118498,20 @@
 "code": "7559"
 },
 "morimori": {
-"price": 28300,
+"price": 28100,
 "condition": "新品",
 "url": "/category/0303002/product/344019",
 "code": "344019"
 }
 },
-"best_price": 28300,
+"best_price": 28100,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 2300,
+"store_spread": 2100,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375683"
@@ -118544,20 +118544,20 @@
 "code": "7560"
 },
 "morimori": {
-"price": 28000,
+"price": 27900,
 "condition": "新品",
 "url": "/category/0303002/product/344020",
 "code": "344020"
 }
 },
-"best_price": 28000,
+"best_price": 27900,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 2000,
+"store_spread": 1900,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375690"
@@ -118590,20 +118590,20 @@
 "code": "7564"
 },
 "morimori": {
-"price": 26100,
+"price": 25800,
 "condition": "新品",
 "url": "/category/0303002/product/344021",
 "code": "344021"
 }
 },
-"best_price": 26100,
-"best_store": "morimori",
+"best_price": 26000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 200,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375706"
@@ -118636,20 +118636,20 @@
 "code": "7562"
 },
 "morimori": {
-"price": 27900,
+"price": 27800,
 "condition": "新品",
 "url": "/category/0303002/product/344022",
 "code": "344022"
 }
 },
-"best_price": 27900,
+"best_price": 27800,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1900,
+"store_spread": 1800,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375713"
@@ -118682,20 +118682,20 @@
 "code": "7563"
 },
 "morimori": {
-"price": 26100,
+"price": 26000,
 "condition": "新品",
 "url": "/category/0303002/product/344023",
 "code": "344023"
 }
 },
-"best_price": 26100,
-"best_store": "morimori",
+"best_price": 26000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375720"
@@ -118728,20 +118728,20 @@
 "code": "7561"
 },
 "morimori": {
-"price": 28000,
+"price": 27900,
 "condition": "新品",
 "url": "/category/0303002/product/344024",
 "code": "344024"
 }
 },
-"best_price": 28000,
+"best_price": 27900,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 2000,
+"store_spread": 1900,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759375737"
@@ -119214,7 +119214,7 @@
 "code": "11466"
 },
 "morimori": {
-"price": 13000,
+"price": 12500,
 "condition": "新品",
 "url": "/category/0303/product/145785",
 "code": "145785"
@@ -119227,7 +119227,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 500,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759301590"
@@ -121232,21 +121232,21 @@
 "count": 3
 },
 "morimori": {
-"price": 17900,
+"price": 18000,
 "condition": "新品",
-"url": "/category/0304012/product/303932",
-"code": "303932",
+"url": "/category/0304012/product/303931",
+"code": "303931",
 "count": 3
 }
 },
-"best_price": 17900,
+"best_price": 18000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1400,
+"store_spread": 1500,
 "updated_at": "2026-12-13",
 "jans": [
 "4942857242836",
@@ -122160,21 +122160,21 @@
 "count": 4
 },
 "morimori": {
-"price": 63100,
+"price": 63000,
 "condition": "新品",
 "url": "/category/0304012/product/338180",
 "code": "338180",
 "count": 4
 }
 },
-"best_price": 63100,
-"best_store": "morimori",
+"best_price": 63000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4986773267269",
@@ -125489,21 +125489,21 @@
 "code": "1705"
 },
 "morimori": {
-"price": 15000,
+"price": 13500,
 "condition": "新品",
-"url": "/category/0303006/product/192728",
-"code": "192728",
+"url": "/category/0303006/product/192727",
+"code": "192727",
 "count": 3
 }
 },
-"best_price": 15000,
-"best_store": "morimori",
+"best_price": 13500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1500,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "0840353900981",
@@ -126905,21 +126905,21 @@
 "count": 3
 },
 "morimori": {
-"price": 68500,
+"price": 71500,
 "condition": "新品",
 "url": "/category/0304001/product/303867",
 "code": "303867",
 "count": 3
 }
 },
-"best_price": 68500,
-"best_store": "ichome",
+"best_price": 71500,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 2000,
+"store_spread": 5000,
 "updated_at": "2026-12-13",
 "jans": [
 "0840353922518",
@@ -130459,13 +130459,13 @@
 },
 "stores": {
 "morimori": {
-"price": 36000,
+"price": 34000,
 "condition": "新品",
 "url": "/category/0303003/product/291286",
 "code": "291286"
 }
 },
-"best_price": 36000,
+"best_price": 34000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -130921,13 +130921,13 @@
 },
 "stores": {
 "morimori": {
-"price": 28500,
+"price": 26800,
 "condition": "新品",
 "url": "/category/0303003/product/307269",
 "code": "307269"
 }
 },
-"best_price": 28500,
+"best_price": 26800,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -225117,7 +225117,7 @@
 "code": "6824"
 },
 "morimori": {
-"price": 41600,
+"price": 46500,
 "condition": "新品",
 "url": "/category/0303020/product/303717",
 "code": "303717"
@@ -225163,7 +225163,7 @@
 "code": "6823"
 },
 "morimori": {
-"price": 38600,
+"price": 44000,
 "condition": "新品",
 "url": "/category/0303020/product/303716",
 "code": "303716"
@@ -225176,7 +225176,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 8400,
+"store_spread": 7000,
 "updated_at": "2026-12-13",
 "jans": [
 "0840353931510"
@@ -331432,7 +331432,7 @@
 "count": 3
 },
 "morimori": {
-"price": 182000,
+"price": 178000,
 "condition": "新品",
 "url": "/category/0301065/product/299623",
 "code": "299623",
@@ -331457,14 +331457,14 @@
 "count": 2
 }
 },
-"best_price": 182000,
-"best_store": "morimori",
+"best_price": 178000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 4000,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995648294",
@@ -331501,7 +331501,7 @@
 "count": 3
 },
 "morimori": {
-"price": 205000,
+"price": 204500,
 "condition": "新品",
 "url": "/category/0301065/product/299624",
 "code": "299624",
@@ -331526,14 +331526,14 @@
 "count": 2
 }
 },
-"best_price": 205000,
-"best_store": "morimori",
+"best_price": 204500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 500,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "4549995648324",
@@ -343124,20 +343124,20 @@
 "code": "4170"
 },
 "morimori": {
-"price": 9800,
+"price": 9000,
 "condition": "新品",
 "url": "/category/03/product/71901",
 "code": "71901"
 }
 },
-"best_price": 9800,
-"best_store": "morimori",
+"best_price": 9500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 300,
+"store_spread": 500,
 "updated_at": "2026-12-13",
 "jans": [
 "4580769440102"
@@ -368347,7 +368347,7 @@
 "code": "S011305"
 },
 "morimori": {
-"price": 79900,
+"price": 79800,
 "condition": "新品",
 "url": "/category/0303002/product/299422",
 "code": "299422"
@@ -368360,7 +368360,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 200,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759354664"
@@ -368668,13 +368668,13 @@
 },
 "stores": {
 "morimori": {
-"price": 28600,
+"price": 27300,
 "condition": "新品",
 "url": "/category/0303002/product/281129",
 "code": "281129"
 }
 },
-"best_price": 28600,
+"best_price": 27300,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -368845,7 +368845,7 @@
 "code": "S006339"
 },
 "morimori": {
-"price": 36000,
+"price": 37000,
 "condition": "新品",
 "url": "/category/0303002/product/187598",
 "code": "187598"
@@ -368858,7 +368858,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1000,
+"store_spread": 0,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759329037"
@@ -368884,7 +368884,7 @@
 "code": "S009276"
 },
 "morimori": {
-"price": 33800,
+"price": 35800,
 "condition": "新品",
 "url": "/category/0303002/product/187599",
 "code": "187599"
@@ -368897,7 +368897,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 3200,
+"store_spread": 1200,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759329044"
@@ -368950,13 +368950,13 @@
 },
 "stores": {
 "morimori": {
-"price": 33500,
+"price": 35000,
 "condition": "新品",
 "url": "/category/0303002/product/187602",
 "code": "187602"
 }
 },
-"best_price": 33500,
+"best_price": 35000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -369146,20 +369146,20 @@
 "code": "6805"
 },
 "morimori": {
-"price": 50600,
+"price": 50000,
 "condition": "新品",
 "url": "/category/0303002/product/307244",
 "code": "307244"
 }
 },
-"best_price": 50600,
-"best_store": "morimori",
+"best_price": 50500,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 500,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759362584"
@@ -369192,20 +369192,20 @@
 "code": "6807"
 },
 "morimori": {
-"price": 51600,
+"price": 51000,
 "condition": "新品",
 "url": "/category/0303002/product/307245",
 "code": "307245"
 }
 },
-"best_price": 51600,
-"best_store": "morimori",
+"best_price": 51500,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1100,
+"store_spread": 1000,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759362591"
@@ -369258,13 +369258,13 @@
 },
 "stores": {
 "morimori": {
-"price": 110100,
+"price": 70000,
 "condition": "新品",
 "url": "/category/0303002/product/278381",
 "code": "278381"
 }
 },
-"best_price": 110100,
+"best_price": 70000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -369324,13 +369324,13 @@
 },
 "stores": {
 "morimori": {
-"price": 72000,
+"price": 55000,
 "condition": "新品",
 "url": "/category/0303002/product/281103",
 "code": "281103"
 }
 },
-"best_price": 72000,
+"best_price": 55000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -369462,20 +369462,20 @@
 "code": "6801"
 },
 "morimori": {
-"price": 20000,
+"price": 21000,
 "condition": "新品",
 "url": "/category/0303002/product/190740",
 "code": "190740"
 }
 },
-"best_price": 20000,
-"best_store": "mobile",
+"best_price": 21000,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 0,
+"store_spread": 1000,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759329990"
@@ -369508,7 +369508,7 @@
 "code": "6802"
 },
 "morimori": {
-"price": 19100,
+"price": 19000,
 "condition": "新品",
 "url": "/category/0303002/product/190741",
 "code": "190741"
@@ -369547,20 +369547,20 @@
 "code": "S011301"
 },
 "morimori": {
-"price": 37000,
+"price": 36700,
 "condition": "新品",
 "url": "/category/0303002/product/295000",
 "code": "295000"
 }
 },
-"best_price": 37000,
+"best_price": 36700,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 2500,
+"store_spread": 2200,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759352103"
@@ -369664,7 +369664,7 @@
 "code": "S011304"
 },
 "morimori": {
-"price": 37000,
+"price": 36700,
 "condition": "新品",
 "url": "/category/0303002/product/295003",
 "code": "295003"
@@ -369677,7 +369677,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 500,
+"store_spread": 800,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759352134"
@@ -369781,7 +369781,7 @@
 "code": "S008390"
 },
 "morimori": {
-"price": 15100,
+"price": 15000,
 "condition": "新品",
 "url": "/category/0303/product/140832",
 "code": "140832"
@@ -369794,7 +369794,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 2900,
+"store_spread": 3000,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759293482"
@@ -369932,20 +369932,20 @@
 "code": "6806"
 },
 "morimori": {
-"price": 51300,
+"price": 50500,
 "condition": "新品",
 "url": "/category/0303002/product/307246",
 "code": "307246"
 }
 },
-"best_price": 51300,
-"best_store": "morimori",
+"best_price": 51000,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 800,
+"store_spread": 500,
 "updated_at": "2026-12-13",
 "jans": [
 "0753759362607"
@@ -378709,13 +378709,13 @@
 },
 "stores": {
 "morimori": {
-"price": 89200,
+"price": 78000,
 "condition": "新品",
 "url": "/category/0304003/product/284584",
 "code": "284584"
 }
 },
-"best_price": 89200,
+"best_price": 78000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -389188,13 +389188,13 @@
 },
 "stores": {
 "morimori": {
-"price": 32000,
+"price": 30000,
 "condition": "新品",
 "url": "/category/0303022/product/281122",
 "code": "281122"
 }
 },
-"best_price": 32000,
+"best_price": 30000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -389221,13 +389221,13 @@
 },
 "stores": {
 "morimori": {
-"price": 20000,
+"price": 18000,
 "condition": "新品",
 "url": "/category/0303022/product/190750",
 "code": "190750"
 }
 },
-"best_price": 20000,
+"best_price": 18000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
