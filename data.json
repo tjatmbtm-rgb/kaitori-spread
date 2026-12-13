@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-13T16:20+09:00",
-"fetched_at": "2026-12-13T16:20+09:00",
+"generated_at": "2026-12-13T19:16+09:00",
+"fetched_at": "2026-12-13T19:16+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -1152,7 +1152,7 @@
 "code": "10834"
 },
 "mobile": {
-"price": 16000,
+"price": 15700,
 "condition": "新品",
 "url": "/Prod/2/01",
 "code": "S014089"
@@ -339532,7 +339532,7 @@
 "code": "1253"
 },
 "mobile": {
-"price": 148000,
+"price": 147000,
 "condition": "新品",
 "deduction": "捺印なし",
 "url": "/Prod/2/09",
@@ -339559,7 +339559,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 4000,
+"store_spread": 5000,
 "updated_at": "2026-12-13",
 "jans": [
 "4548736106284"
