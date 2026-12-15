@@ -240,6 +240,17 @@ footer b{color:#344054}
   .sheet{width:760px;left:50%;right:auto;transform:translate(-50%,102%)}
   .sheet.open{transform:translate(-50%,0)}
 }
+
+/* --- A8広告（PR） 2026-12-15 --- */
+.prad{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:12px 14px;margin:0 0 12px}
+.prad-head{display:flex;align-items:center;gap:7px;margin-bottom:6px}
+.prad-badge{background:var(--blue);color:#fff;font-size:10px;font-weight:800;letter-spacing:.1em;padding:2px 8px;border-radius:6px;line-height:1.4}
+.prad-kicker{font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.prad-title{font-size:13.5px;font-weight:800;margin:0 0 4px;line-height:1.5}
+.prad-copy{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 10px}
+.prad-cta{margin:0}
+.prad-cta a{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;font-size:13px;padding:10px 12px;border-radius:12px;line-height:1.5;word-break:break-word}
+.prad-note{font-size:10.5px;line-height:1.6;color:var(--muted);margin:8px 0 0}
 </style>
 </head>
 <body>
@@ -296,6 +307,14 @@ footer b{color:#344054}
 
 <main>
   <div class="wrap">
+    <aside class="prad" aria-label="広告（PR）">
+      <div class="prad-head"><span class="prad-badge">PR</span><span class="prad-kicker">広告</span></div>
+      <p class="prad-title">スマホ本体だけを先に売るなら</p>
+      <p class="prad-copy">このページで比べている4店舗のほかに、スマホを宅配で査定してもらえる窓口もあります。1台から査定を出せるので、値段を見てから決めたいときに。</p>
+      <p class="prad-cta"><a href="https://px.a8.net/svt/ejp?a8mat=4BIRAE+G3W7ZM+1SOW+ZQ80I" rel="nofollow">あなたの携帯・スマホ、実は高く売れるんです！</a> <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BIRAE+G3W7ZM+1SOW+ZQ80I" alt=""></p>
+      <p class="prad-note">※本ページにはアフィリエイト広告（PR）が含まれます。買取価格は端末の状態・時期によって変わります。</p>
+    </aside>
+
     <div class="result"><span id="resultText"></span><span id="sortLabel"></span></div>
     <div class="list" id="list"></div>
     <button class="showmore" id="showmore" hidden></button>
