@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-27T13:18+09:00",
-"fetched_at": "2026-12-27T13:18+09:00",
+"generated_at": "2026-12-27T16:17+09:00",
+"fetched_at": "2026-12-27T16:17+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -450,20 +450,20 @@
 "code": "550"
 },
 "morimori": {
-"price": 136400,
+"price": 136800,
 "condition": "新品",
 "url": "/category/0108001/product/1098",
 "code": "1098"
 }
 },
-"best_price": 136700,
-"best_store": "rudeya",
-"diff": 18720,
-"rate": 115.9,
+"best_price": 136800,
+"best_store": "morimori",
+"diff": 18820,
+"rate": 116.0,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 300,
+"store_spread": 400,
 "updated_at": "2026-12-27",
 "jans": [
 "4549576161617"
@@ -497,20 +497,20 @@
 "code": "6651"
 },
 "morimori": {
-"price": 136400,
+"price": 136800,
 "condition": "新品",
 "url": "/category/0108001/product/318746",
 "code": "318746"
 }
 },
-"best_price": 136700,
-"best_store": "rudeya",
-"diff": 18720,
-"rate": 115.9,
+"best_price": 136800,
+"best_store": "morimori",
+"diff": 18820,
+"rate": 116.0,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1700,
+"store_spread": 1800,
 "updated_at": "2026-12-27",
 "jans": [
 "4549576275383"
@@ -550,20 +550,20 @@
 "code": "4756"
 },
 "morimori": {
-"price": 127200,
+"price": 127600,
 "condition": "新品",
 "url": "/category/0108001/product/268434",
 "code": "268434"
 }
 },
-"best_price": 127500,
-"best_store": "rudeya",
-"diff": 17520,
-"rate": 115.9,
+"best_price": 127600,
+"best_store": "morimori",
+"diff": 17620,
+"rate": 116.0,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 1500,
+"store_spread": 1600,
 "updated_at": "2026-12-27",
 "jans": [
 "4549576247038"
@@ -6060,8 +6060,8 @@
 "morimori": {
 "price": 67900,
 "condition": "新品",
-"url": "/category/0304003/product/306745",
-"code": "306745",
+"url": "/category/0304003/product/306741",
+"code": "306741",
 "count": 6
 }
 },
@@ -6240,7 +6240,7 @@
 "code": "7051"
 },
 "mobile": {
-"price": 8300,
+"price": 8200,
 "condition": "新品",
 "url": "/Prod/2/01",
 "code": "S009806"
@@ -6253,7 +6253,7 @@
 "code": "5828"
 },
 "morimori": {
-"price": 8200,
+"price": 8000,
 "condition": "新品",
 "url": "/category/0104003/product/294699",
 "code": "294699"
@@ -6266,7 +6266,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 100,
+"store_spread": 300,
 "updated_at": "2026-12-27",
 "jans": [
 "4902370552843"
@@ -6583,7 +6583,7 @@
 "code": "5305"
 },
 "morimori": {
-"price": 10700,
+"price": 10600,
 "condition": "新品",
 "url": "/category/0104003/product/278528",
 "code": "278528"
@@ -6596,7 +6596,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 500,
+"store_spread": 600,
 "updated_at": "2026-12-27",
 "jans": [
 "4902370552195"
@@ -13081,7 +13081,7 @@
 "code": "3642"
 },
 "morimori": {
-"price": 92500,
+"price": 92600,
 "condition": "新品",
 "url": "/category/0108001/product/183572",
 "code": "183572"
@@ -13134,7 +13134,7 @@
 "code": "4757"
 },
 "morimori": {
-"price": 92500,
+"price": 92600,
 "condition": "新品",
 "url": "/category/0108001/product/268435",
 "code": "268435"
@@ -27101,7 +27101,7 @@
 "code": "7276"
 },
 "morimori": {
-"price": 40000,
+"price": 39500,
 "condition": "新品",
 "url": "/category/0303020/product/344612",
 "code": "344612"
@@ -29973,8 +29973,8 @@
 "morimori": {
 "price": 92100,
 "condition": "新品",
-"url": "/category/0304003/product/351087",
-"code": "351087",
+"url": "/category/0304003/product/351089",
+"code": "351089",
 "count": 4
 }
 },
@@ -118646,7 +118646,7 @@
 "code": "S011316"
 },
 "morimori": {
-"price": 50000,
+"price": 45100,
 "condition": "新品",
 "url": "/category/0303002/product/287091",
 "code": "287091"
@@ -118802,7 +118802,7 @@
 "code": "11469"
 },
 "morimori": {
-"price": 36000,
+"price": 35800,
 "condition": "新品",
 "url": "/category/0303002/product/187600",
 "code": "187600"
@@ -118815,7 +118815,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1400,
+"store_spread": 1600,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759329273"
@@ -123377,21 +123377,21 @@
 "count": 3
 },
 "morimori": {
-"price": 200100,
+"price": 200000,
 "condition": "新品",
-"url": "/category/0304012/product/349550",
-"code": "349550",
+"url": "/category/0304012/product/349551",
+"code": "349551",
 "count": 3
 }
 },
-"best_price": 200100,
-"best_store": "morimori",
+"best_price": 200000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 10100,
+"store_spread": 10000,
 "updated_at": "2026-12-27",
 "jans": [
 "4986773261274",
@@ -125193,21 +125193,21 @@
 "count": 4
 },
 "morimori": {
-"price": 16000,
+"price": 15500,
 "condition": "新品",
 "url": "/category/0303006/product/338983",
 "code": "338983",
 "count": 4
 }
 },
-"best_price": 16000,
-"best_store": "morimori",
+"best_price": 15500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 2000,
+"store_spread": 1500,
 "updated_at": "2026-12-27",
 "jans": [
 "0840353943339",
@@ -130232,13 +130232,13 @@
 },
 "stores": {
 "morimori": {
-"price": 34100,
+"price": 33500,
 "condition": "新品",
 "url": "/category/0303003/product/291286",
 "code": "291286"
 }
 },
-"best_price": 34100,
+"best_price": 33500,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -180780,10 +180780,10 @@
 "count": 2
 },
 "morimori": {
-"price": 19000,
+"price": 18500,
 "condition": "新品",
-"url": "/category/0304004/product/318740",
-"code": "318740",
+"url": "/category/0304004/product/318741",
+"code": "318741",
 "count": 2
 }
 },
@@ -182115,21 +182115,21 @@
 "count": 2
 },
 "morimori": {
-"price": 41600,
+"price": 41500,
 "condition": "新品",
 "url": "/category/0304004/product/343351",
 "code": "343351",
 "count": 2
 }
 },
-"best_price": 41600,
+"best_price": 41500,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 1100,
+"store_spread": 1000,
 "updated_at": "2026-12-27",
 "jans": [
 "4580038873082",
@@ -182269,21 +182269,21 @@
 "count": 2
 },
 "morimori": {
-"price": 54100,
+"price": 52100,
 "condition": "新品",
 "url": "/category/0304004/product/349565",
 "code": "349565",
 "count": 2
 }
 },
-"best_price": 54100,
-"best_store": "morimori",
+"best_price": 53000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 2100,
+"store_spread": 1000,
 "updated_at": "2026-12-27",
 "jans": [
 "4580038873297",
@@ -190156,7 +190156,7 @@
 "code": "7668"
 },
 "morimori": {
-"price": 14500,
+"price": 14000,
 "condition": "新品",
 "url": "/category/0101003/product/351162",
 "code": "351162"
@@ -228558,10 +228558,10 @@
 "count": 3
 },
 "morimori": {
-"price": 36000,
+"price": 35500,
 "condition": "新品",
-"url": "/category/0304007/product/290789",
-"code": "290789",
+"url": "/category/0304007/product/290790",
+"code": "290790",
 "count": 3
 }
 },
@@ -228572,7 +228572,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 0,
+"store_spread": 500,
 "updated_at": "2026-12-27",
 "jans": [
 "6932554402310",
@@ -335947,7 +335947,7 @@
 "count": 2
 },
 "morimori": {
-"price": 16000,
+"price": 15500,
 "condition": "新品",
 "url": "/category/0304008/product/338171",
 "code": "338171",
@@ -336527,21 +336527,21 @@
 "count": 3
 },
 "morimori": {
-"price": 32200,
+"price": 31500,
 "condition": "新品",
 "url": "/category/0304008/product/298714",
 "code": "298714",
 "count": 3
 }
 },
-"best_price": 32200,
-"best_store": "morimori",
+"best_price": 32000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 2200,
+"store_spread": 2000,
 "updated_at": "2026-12-27",
 "jans": [
 "4582239433614",
@@ -368123,20 +368123,20 @@
 "code": "S012993"
 },
 "morimori": {
-"price": 31100,
+"price": 30100,
 "condition": "新品",
 "url": "/category/0303002/product/344025",
 "code": "344025"
 }
 },
-"best_price": 31100,
+"best_price": 30100,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1100,
+"store_spread": 100,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759375867"
@@ -368672,20 +368672,20 @@
 "code": "S011318"
 },
 "morimori": {
-"price": 44700,
+"price": 47700,
 "condition": "新品",
 "url": "/category/0303002/product/287094",
 "code": "287094"
 }
 },
-"best_price": 46000,
-"best_store": "mobile",
+"best_price": 47700,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1300,
+"store_spread": 1700,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759345624"
@@ -369170,20 +369170,20 @@
 "code": "S011328"
 },
 "morimori": {
-"price": 54000,
+"price": 53000,
 "condition": "新品",
 "url": "/category/0303002/product/307247",
 "code": "307247"
 }
 },
-"best_price": 54000,
-"best_store": "morimori",
+"best_price": 53000,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1000,
+"store_spread": 0,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759362706"
@@ -369209,20 +369209,20 @@
 "code": "S011329"
 },
 "morimori": {
-"price": 53500,
+"price": 53600,
 "condition": "新品",
 "url": "/category/0303002/product/307248",
 "code": "307248"
 }
 },
-"best_price": 53500,
-"best_store": "mobile",
+"best_price": 53600,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 100,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759362713"
@@ -369439,13 +369439,13 @@
 },
 "stores": {
 "morimori": {
-"price": 58000,
+"price": 57000,
 "condition": "新品",
 "url": "/category/0303002/product/278382",
 "code": "278382"
 }
 },
-"best_price": 58000,
+"best_price": 57000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -369610,7 +369610,7 @@
 "code": "6801"
 },
 "morimori": {
-"price": 20000,
+"price": 19700,
 "condition": "新品",
 "url": "/category/0303002/product/190740",
 "code": "190740"
@@ -369623,7 +369623,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 200,
+"store_spread": 500,
 "updated_at": "2026-12-27",
 "jans": [
 "0753759329990"
@@ -477634,7 +477634,7 @@
 },
 "stores": {
 "mobile": {
-"price": 26000,
+"price": 24000,
 "condition": "新品",
 "url": "/Prod/2/11",
 "code": "S013362"
@@ -477653,14 +477653,14 @@
 "code": "342056"
 }
 },
-"best_price": 26000,
-"best_store": "mobile",
+"best_price": 25900,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1600,
+"store_spread": 1900,
 "updated_at": "2026-12-27",
 "jans": [
 "4974305232328"
