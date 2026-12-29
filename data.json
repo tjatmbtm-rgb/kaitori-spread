@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-29T10:32+09:00",
-"fetched_at": "2026-12-29T10:32+09:00",
+"generated_at": "2026-12-29T13:24+09:00",
+"fetched_at": "2026-12-29T13:24+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -24,21 +24,21 @@
 "updated_label": "2026年12月29日取得"
 }
 },
-"count": 12825,
-"with_official": 1116,
-"both": 5964,
+"count": 12832,
+"with_official": 1121,
+"both": 5961,
 "plus": 68,
 "store_counts": {
 "ichome": 7348,
 "mobile": 1780,
 "rudeya": 3170,
-"morimori": 9348
+"morimori": 9351
 },
 "offer_counts": {
 "ichome": 7359,
 "mobile": 2113,
 "rudeya": 3466,
-"morimori": 9821
+"morimori": 9824
 },
 "categories": {
 "other": 3304,
@@ -53,7 +53,7 @@
 "card": 522,
 "car": 438,
 "pc": 370,
-"watch": 347,
+"watch": 354,
 "housing": 329,
 "av": 216,
 "ipad": 207,
@@ -12779,58 +12779,6 @@
 ]
 },
 {
-"id": "jan-4902370555103-2761fc",
-"category": "game",
-"brand": "Nintendo",
-"name": "Nintendo Switch 2（日本語・国内専用）モンスターハンターワイルズ セット",
-"capacity": "",
-"official": {
-"price": 61980,
-"source": "https://www.nintendo.com/jp/hardware/switch2/lineup/index.html",
-"source_label": "任天堂公式",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 57200,
-"condition": "新品未使用",
-"url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
-"code": "11044"
-},
-"mobile": {
-"price": 56800,
-"condition": "新品",
-"url": "/Prod/2/01",
-"code": "S013813"
-},
-"rudeya": {
-"price": 56000,
-"condition": "新品",
-"deduction": "印有減額無し",
-"url": "/product/item/7581",
-"code": "7581"
-},
-"morimori": {
-"price": 56400,
-"condition": "新品",
-"url": "/category/0104001/product/347407",
-"code": "347407"
-}
-},
-"best_price": 57200,
-"best_store": "ichome",
-"diff": -4780,
-"rate": 92.3,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 1200,
-"updated_at": "2026-12-29",
-"jans": [
-"4902370555103"
-]
-},
-{
 "id": "jan-4549995743371-c2126e",
 "category": "appliance",
 "brand": "Apple",
@@ -13381,6 +13329,58 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4549292037692"
+]
+},
+{
+"id": "jan-4902370555103-2761fc",
+"category": "game",
+"brand": "Nintendo",
+"name": "Nintendo Switch 2（日本語・国内専用）モンスターハンターワイルズ セット",
+"capacity": "",
+"official": {
+"price": 61980,
+"source": "https://www.nintendo.com/jp/hardware/switch2/lineup/index.html",
+"source_label": "任天堂公式",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 56800,
+"condition": "新品未使用",
+"url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
+"code": "11044"
+},
+"mobile": {
+"price": 56800,
+"condition": "新品",
+"url": "/Prod/2/01",
+"code": "S013813"
+},
+"rudeya": {
+"price": 56000,
+"condition": "新品",
+"deduction": "印有減額無し",
+"url": "/product/item/7581",
+"code": "7581"
+},
+"morimori": {
+"price": 56400,
+"condition": "新品",
+"url": "/category/0104001/product/347407",
+"code": "347407"
+}
+},
+"best_price": 56800,
+"best_store": "ichome",
+"diff": -5180,
+"rate": 91.6,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 800,
+"updated_at": "2026-12-29",
+"jans": [
+"4902370555103"
 ]
 },
 {
@@ -15000,58 +15000,6 @@
 ]
 },
 {
-"id": "jan-4902370554779-326dca",
-"category": "game",
-"brand": "Nintendo",
-"name": "Nintendo Switch 2（日本語・国内専用）スプラトゥーン レイダース セット",
-"capacity": "",
-"official": {
-"price": 64980,
-"source": "https://www.nintendo.com/jp/hardware/switch2/lineup/index.html",
-"source_label": "任天堂公式",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 57300,
-"condition": "新品未使用",
-"url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
-"code": "9564"
-},
-"mobile": {
-"price": 56700,
-"condition": "新品",
-"url": "/Prod/2/01",
-"code": "S013272"
-},
-"rudeya": {
-"price": 55000,
-"condition": "新品",
-"deduction": "印有減額無し",
-"url": "/product/item/7032",
-"code": "7032"
-},
-"morimori": {
-"price": 56500,
-"condition": "新品",
-"url": "/category/0104001/product/339089",
-"code": "339089"
-}
-},
-"best_price": 57300,
-"best_store": "ichome",
-"diff": -7680,
-"rate": 88.2,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 2300,
-"updated_at": "2026-12-29",
-"jans": [
-"4902370554779"
-]
-},
-{
 "id": "jan-0815820024170-88e969",
 "category": "game",
 "brand": "META",
@@ -15395,6 +15343,58 @@
 "updated_at": "2026-12-29",
 "jans": [
 "5025155082447"
+]
+},
+{
+"id": "jan-4902370554779-326dca",
+"category": "game",
+"brand": "Nintendo",
+"name": "Nintendo Switch 2（日本語・国内専用）スプラトゥーン レイダース セット",
+"capacity": "",
+"official": {
+"price": 64980,
+"source": "https://www.nintendo.com/jp/hardware/switch2/lineup/index.html",
+"source_label": "任天堂公式",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 57000,
+"condition": "新品未使用",
+"url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
+"code": "9564"
+},
+"mobile": {
+"price": 56700,
+"condition": "新品",
+"url": "/Prod/2/01",
+"code": "S013272"
+},
+"rudeya": {
+"price": 55000,
+"condition": "新品",
+"deduction": "印有減額無し",
+"url": "/product/item/7032",
+"code": "7032"
+},
+"morimori": {
+"price": 56500,
+"condition": "新品",
+"url": "/category/0104001/product/339089",
+"code": "339089"
+}
+},
+"best_price": 57000,
+"best_store": "ichome",
+"diff": -7980,
+"rate": 87.7,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 2000,
+"updated_at": "2026-12-29",
+"jans": [
+"4902370554779"
 ]
 },
 {
@@ -18506,74 +18506,6 @@
 ]
 },
 {
-"id": "jan-4549995677485-6a486b",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 17e 256GB",
-"capacity": "256GB",
-"official": {
-"price": 124800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 114000,
-"condition": "未開封",
-"url": "/productDetail/1444/2073",
-"code": "1444"
-},
-"rudeya": {
-"price": 114000,
-"condition": "新品",
-"deduction": "郵送買取 +300円",
-"url": "/product/item/6696",
-"code": "6696",
-"count": 3
-},
-"morimori": {
-"price": 114500,
-"condition": "新品",
-"url": "/category/0301067/product/318763",
-"code": "318763",
-"count": 3
-},
-"mobile": {
-"price": 114000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 114000
-},
-{
-"label": "simfree開封",
-"price": 85000
-}
-],
-"deduction": "△-11000",
-"url": "/Prod/1/01",
-"code": "S012090",
-"count": 2
-}
-},
-"best_price": 114500,
-"best_store": "morimori",
-"diff": -10300,
-"rate": 91.7,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 500,
-"updated_at": "2026-12-29",
-"jans": [
-"4549995677485",
-"4549995677539",
-"4549995677584"
-]
-},
-{
 "id": "jan-4548736175235-abb29f",
 "category": "audio",
 "brand": "SONY",
@@ -19114,20 +19046,20 @@
 "code": "7981"
 },
 "morimori": {
-"price": 29600,
+"price": 29500,
 "condition": "新品",
 "url": "/category/0506002/product/156472",
 "code": "156472"
 }
 },
-"best_price": 29600,
-"best_store": "morimori",
-"diff": -11100,
-"rate": 72.7,
+"best_price": 29500,
+"best_store": "ichome",
+"diff": -11200,
+"rate": 72.5,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
 "4960759911292"
@@ -20318,45 +20250,6 @@
 ]
 },
 {
-"id": "jan-4960759911001-5fdea5",
-"category": "camera",
-"brand": "",
-"name": "NIKKOR Z DX 24mm f/1.7 4960759911001",
-"capacity": "",
-"official": {
-"price": 40700,
-"source": "https://nij.nikon.com/shop/g/g4960759911001/",
-"source_label": "ニコンダイレクト販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 27500,
-"condition": "印（購入店シール）なし",
-"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
-"code": "7991"
-},
-"morimori": {
-"price": 28000,
-"condition": "新品",
-"url": "/category/0506002/product/177204",
-"code": "177204"
-}
-},
-"best_price": 28000,
-"best_store": "morimori",
-"diff": -12700,
-"rate": 68.8,
-"caution": false,
-"caution_note": "",
-"store_count": 2,
-"store_spread": 500,
-"updated_at": "2026-12-29",
-"jans": [
-"4960759911001"
-]
-},
-{
 "id": "jan-4548736175624-3bcac3",
 "category": "camera",
 "brand": "SONY",
@@ -20808,53 +20701,6 @@
 ]
 },
 {
-"id": "jan-4549292119060-a249cf",
-"category": "camera",
-"brand": "Canon",
-"name": "Canon PowerShot SX740 HS [シルバー]",
-"capacity": "",
-"official": {
-"price": 79200,
-"source": "https://store.canon.jp/online/g/gPS-SX740-003/",
-"source_label": "キヤノンオンラインショップ販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 66100,
-"condition": "印(購入店シール)なし",
-"url": "/electricAppliance?category=JHJJVuE8FnguOTOr",
-"code": "870"
-},
-"mobile": {
-"price": 63000,
-"condition": "新品",
-"deduction": "印あり-2000",
-"url": "/Prod/2/09",
-"code": "S002670"
-},
-"rudeya": {
-"price": 64500,
-"condition": "新品",
-"deduction": "保証書店舗印あり-2000円",
-"url": "/product/item/3513",
-"code": "3513"
-}
-},
-"best_price": 66100,
-"best_store": "ichome",
-"diff": -13100,
-"rate": 83.5,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 3100,
-"updated_at": "2026-12-29",
-"jans": [
-"4549292119060"
-]
-},
-{
 "id": "jan-4560330111709-4f99c5",
 "category": "kitchen",
 "brand": "Balmuda",
@@ -20898,6 +20744,92 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4560330111709"
+]
+},
+{
+"id": "jan-4549292119060-a249cf",
+"category": "camera",
+"brand": "Canon",
+"name": "Canon PowerShot SX740 HS [シルバー]",
+"capacity": "",
+"official": {
+"price": 79200,
+"source": "https://store.canon.jp/online/g/gPS-SX740-003/",
+"source_label": "キヤノンオンラインショップ販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 66000,
+"condition": "印(購入店シール)なし",
+"url": "/electricAppliance?category=JHJJVuE8FnguOTOr",
+"code": "870"
+},
+"mobile": {
+"price": 63000,
+"condition": "新品",
+"deduction": "印あり-2000",
+"url": "/Prod/2/09",
+"code": "S002670"
+},
+"rudeya": {
+"price": 64500,
+"condition": "新品",
+"deduction": "保証書店舗印あり-2000円",
+"url": "/product/item/3513",
+"code": "3513"
+}
+},
+"best_price": 66000,
+"best_store": "ichome",
+"diff": -13200,
+"rate": 83.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 3000,
+"updated_at": "2026-12-29",
+"jans": [
+"4549292119060"
+]
+},
+{
+"id": "jan-4960759911001-5fdea5",
+"category": "camera",
+"brand": "",
+"name": "NIKKOR Z DX 24mm f/1.7 4960759911001",
+"capacity": "",
+"official": {
+"price": 40700,
+"source": "https://nij.nikon.com/shop/g/g4960759911001/",
+"source_label": "ニコンダイレクト販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 27500,
+"condition": "印（購入店シール）なし",
+"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
+"code": "7991"
+},
+"morimori": {
+"price": 27000,
+"condition": "新品",
+"url": "/category/0506002/product/177204",
+"code": "177204"
+}
+},
+"best_price": 27500,
+"best_store": "ichome",
+"diff": -13200,
+"rate": 67.6,
+"caution": false,
+"caution_note": "",
+"store_count": 2,
+"store_spread": 500,
+"updated_at": "2026-12-29",
+"jans": [
+"4960759911001"
 ]
 },
 {
@@ -21488,45 +21420,6 @@
 ]
 },
 {
-"id": "jan-4549292219487-47dd4f",
-"category": "camera",
-"brand": "Canon",
-"name": "CANON RF28mm F2.8 STM 4549292219487",
-"capacity": "",
-"official": {
-"price": 51700,
-"source": "https://store.canon.jp/online/g/g6128C001/",
-"source_label": "キヤノンオンラインショップ販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 37500,
-"condition": "新品",
-"url": "/electricAppliance?category=LxDToQpeDxwnKhrw",
-"code": "5382"
-},
-"morimori": {
-"price": 37600,
-"condition": "新品",
-"url": "/category/0506001/product/175147",
-"code": "175147"
-}
-},
-"best_price": 37600,
-"best_store": "morimori",
-"diff": -14100,
-"rate": 72.7,
-"caution": false,
-"caution_note": "",
-"store_count": 2,
-"store_spread": 100,
-"updated_at": "2026-12-29",
-"jans": [
-"4549292219487"
-]
-},
-{
 "id": "jan-4960759904317-f3891b",
 "category": "camera",
 "brand": "Nikon",
@@ -21616,6 +21509,45 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4969929261342"
+]
+},
+{
+"id": "jan-4549292219487-47dd4f",
+"category": "camera",
+"brand": "Canon",
+"name": "CANON RF28mm F2.8 STM 4549292219487",
+"capacity": "",
+"official": {
+"price": 51700,
+"source": "https://store.canon.jp/online/g/g6128C001/",
+"source_label": "キヤノンオンラインショップ販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 37500,
+"condition": "新品",
+"url": "/electricAppliance?category=LxDToQpeDxwnKhrw",
+"code": "5382"
+},
+"morimori": {
+"price": 37000,
+"condition": "新品",
+"url": "/category/0506001/product/175147",
+"code": "175147"
+}
+},
+"best_price": 37500,
+"best_store": "ichome",
+"diff": -14200,
+"rate": 72.5,
+"caution": false,
+"caution_note": "",
+"store_count": 2,
+"store_spread": 500,
+"updated_at": "2026-12-29",
+"jans": [
+"4549292219487"
 ]
 },
 {
@@ -24795,52 +24727,6 @@
 ]
 },
 {
-"id": "jan-4960759900159-2c09ae",
-"category": "camera",
-"brand": "",
-"name": "NIKKOR Z DX 16-50F3.5-6.3 VR 4960759900159",
-"capacity": "",
-"official": {
-"price": 41800,
-"source": "https://nij.nikon.com/shop/g/g4960759900159/",
-"source_label": "ニコンダイレクト販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 23000,
-"condition": "新品",
-"url": "/electricAppliance?category=IIsNECRAbqYhV8BT",
-"code": "4632"
-},
-"mobile": {
-"price": 23000,
-"condition": "新品",
-"deduction": "印なし",
-"url": "/Prod/2/18",
-"code": "S003950"
-},
-"morimori": {
-"price": 23100,
-"condition": "新品",
-"url": "/category/0506002/product/41340",
-"code": "41340"
-}
-},
-"best_price": 23100,
-"best_store": "morimori",
-"diff": -18700,
-"rate": 55.3,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 100,
-"updated_at": "2026-12-29",
-"jans": [
-"4960759900159"
-]
-},
-{
 "id": "jan-4960759910356-cc44d5",
 "category": "camera",
 "brand": "Nikon",
@@ -24877,6 +24763,52 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4960759910356"
+]
+},
+{
+"id": "jan-4960759900159-2c09ae",
+"category": "camera",
+"brand": "",
+"name": "NIKKOR Z DX 16-50F3.5-6.3 VR 4960759900159",
+"capacity": "",
+"official": {
+"price": 41800,
+"source": "https://nij.nikon.com/shop/g/g4960759900159/",
+"source_label": "ニコンダイレクト販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 23000,
+"condition": "新品",
+"url": "/electricAppliance?category=IIsNECRAbqYhV8BT",
+"code": "4632"
+},
+"mobile": {
+"price": 23000,
+"condition": "新品",
+"deduction": "印なし",
+"url": "/Prod/2/18",
+"code": "S003950"
+},
+"morimori": {
+"price": 23000,
+"condition": "新品",
+"url": "/category/0506002/product/41340",
+"code": "41340"
+}
+},
+"best_price": 23000,
+"best_store": "ichome",
+"diff": -18800,
+"rate": 55.0,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4960759900159"
 ]
 },
 {
@@ -26173,6 +26105,52 @@
 ]
 },
 {
+"id": "jan-4549292248982-75177d",
+"category": "camera",
+"brand": "Canon",
+"name": "CANON RF45mm F1.2 STM 4549292248982",
+"capacity": "",
+"official": {
+"price": 66000,
+"source": "https://store.canon.jp/online/g/g7198C001/",
+"source_label": "キヤノンオンラインショップ販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 44500,
+"condition": "印（購入店シール）なし",
+"url": "/electricAppliance?category=LxDToQpeDxwnKhrw",
+"code": "8042"
+},
+"rudeya": {
+"price": 40000,
+"condition": "新品",
+"deduction": "店舗印あり・キャッシュバックキャンペーン登録済商品買取不可",
+"url": "/product/item/6517",
+"code": "6517"
+},
+"morimori": {
+"price": 45000,
+"condition": "新品",
+"url": "/category/0506001/product/305136",
+"code": "305136"
+}
+},
+"best_price": 45000,
+"best_store": "morimori",
+"diff": -21000,
+"rate": 68.2,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 5000,
+"updated_at": "2026-12-29",
+"jans": [
+"4549292248982"
+]
+},
+{
 "id": "jan-6932554424527-dabd16",
 "category": "android",
 "brand": "Xiaomi",
@@ -26220,52 +26198,6 @@
 "6932554424527",
 "6932554456870",
 "6932554463847"
-]
-},
-{
-"id": "jan-4549292248982-75177d",
-"category": "camera",
-"brand": "Canon",
-"name": "CANON RF45mm F1.2 STM 4549292248982",
-"capacity": "",
-"official": {
-"price": 66000,
-"source": "https://store.canon.jp/online/g/g7198C001/",
-"source_label": "キヤノンオンラインショップ販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 44500,
-"condition": "印（購入店シール）なし",
-"url": "/electricAppliance?category=LxDToQpeDxwnKhrw",
-"code": "8042"
-},
-"rudeya": {
-"price": 40000,
-"condition": "新品",
-"deduction": "店舗印あり・キャッシュバックキャンペーン登録済商品買取不可",
-"url": "/product/item/6517",
-"code": "6517"
-},
-"morimori": {
-"price": 44500,
-"condition": "新品",
-"url": "/category/0506001/product/305136",
-"code": "305136"
-}
-},
-"best_price": 44500,
-"best_store": "ichome",
-"diff": -21500,
-"rate": 67.4,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 4500,
-"updated_at": "2026-12-29",
-"jans": [
-"4549292248982"
 ]
 },
 {
@@ -27989,6 +27921,45 @@
 ]
 },
 {
+"id": "jan-4960759917416-9b6fbb",
+"category": "camera",
+"brand": "",
+"name": "NIKKOR Z DX MC 35mm f/1.7 4960759917416",
+"capacity": "",
+"official": {
+"price": 64900,
+"source": "https://nij.nikon.com/shop/g/g4960759917416/",
+"source_label": "ニコンダイレクト販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 40200,
+"condition": "印なし",
+"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
+"code": "8340"
+},
+"morimori": {
+"price": 40300,
+"condition": "新品",
+"url": "/category/0506002/product/305112",
+"code": "305112"
+}
+},
+"best_price": 40300,
+"best_store": "morimori",
+"diff": -24600,
+"rate": 62.1,
+"caution": false,
+"caution_note": "",
+"store_count": 2,
+"store_spread": 100,
+"updated_at": "2026-12-29",
+"jans": [
+"4960759917416"
+]
+},
+{
 "id": "jan-4549995695298-00f0e6",
 "category": "audio",
 "brand": "Beats",
@@ -28025,45 +27996,6 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4549995695298"
-]
-},
-{
-"id": "jan-4960759917416-9b6fbb",
-"category": "camera",
-"brand": "",
-"name": "NIKKOR Z DX MC 35mm f/1.7 4960759917416",
-"capacity": "",
-"official": {
-"price": 64900,
-"source": "https://nij.nikon.com/shop/g/g4960759917416/",
-"source_label": "ニコンダイレクト販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 40200,
-"condition": "印なし",
-"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
-"code": "8340"
-},
-"morimori": {
-"price": 40200,
-"condition": "新品",
-"url": "/category/0506002/product/305112",
-"code": "305112"
-}
-},
-"best_price": 40200,
-"best_store": "ichome",
-"diff": -24700,
-"rate": 61.9,
-"caution": false,
-"caution_note": "",
-"store_count": 2,
-"store_spread": 0,
-"updated_at": "2026-12-29",
-"jans": [
-"4960759917416"
 ]
 },
 {
@@ -28631,74 +28563,6 @@
 "updated_at": "2026-12-29",
 "jans": [
 "5025155103432"
-]
-},
-{
-"id": "jan-4549995677638-ae7f01",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 17e 512GB",
-"capacity": "512GB",
-"official": {
-"price": 159800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 118000,
-"condition": "未開封",
-"url": "/productDetail/1445/2075",
-"code": "1445"
-},
-"rudeya": {
-"price": 118000,
-"condition": "新品",
-"deduction": "郵送買取 +300円",
-"url": "/product/item/6699",
-"code": "6699",
-"count": 3
-},
-"morimori": {
-"price": 134200,
-"condition": "新品",
-"url": "/category/0301067/product/318768",
-"code": "318768",
-"count": 3
-},
-"mobile": {
-"price": 117000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 117000
-},
-{
-"label": "simfree開封",
-"price": 100000
-}
-],
-"deduction": "△-2000",
-"url": "/Prod/1/01",
-"code": "S012091",
-"count": 2
-}
-},
-"best_price": 134200,
-"best_store": "morimori",
-"diff": -25600,
-"rate": 84.0,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 17200,
-"updated_at": "2026-12-29",
-"jans": [
-"4549995677638",
-"4549995677683",
-"4549995677737"
 ]
 },
 {
@@ -29917,20 +29781,20 @@
 "code": "2839"
 },
 "morimori": {
-"price": 45100,
+"price": 45000,
 "condition": "新品",
 "url": "/category/0506012/product/119402",
 "code": "119402"
 }
 },
-"best_price": 45100,
-"best_store": "morimori",
-"diff": -27500,
-"rate": 62.1,
+"best_price": 45000,
+"best_store": "ichome",
+"diff": -27600,
+"rate": 62.0,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
 "4548736100688"
@@ -30808,6 +30672,52 @@
 ]
 },
 {
+"id": "jan-4960759915979-889f5d",
+"category": "camera",
+"brand": "Nikon",
+"name": "NIKON NIKKOR Z 50mm f/1.4 4960759915979",
+"capacity": "",
+"official": {
+"price": 81400,
+"source": "https://nij.nikon.com/shop/g/g4960759915979/",
+"source_label": "ニコンダイレクト販売価格（税込）",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"ichome": {
+"price": 50600,
+"condition": "印なし",
+"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
+"code": "8241"
+},
+"rudeya": {
+"price": 50600,
+"condition": "新品",
+"deduction": "店舗印あり買取不可",
+"url": "/product/item/7034",
+"code": "7034"
+},
+"morimori": {
+"price": 50700,
+"condition": "新品",
+"url": "/category/0506002/product/272749",
+"code": "272749"
+}
+},
+"best_price": 50700,
+"best_store": "morimori",
+"diff": -30700,
+"rate": 62.3,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 100,
+"updated_at": "2026-12-29",
+"jans": [
+"4960759915979"
+]
+},
+{
 "id": "jan-4960759910615-a4e09a",
 "category": "camera",
 "brand": "Nikon",
@@ -30993,52 +30903,6 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4549995737899"
-]
-},
-{
-"id": "jan-4960759915979-889f5d",
-"category": "camera",
-"brand": "Nikon",
-"name": "NIKON NIKKOR Z 50mm f/1.4 4960759915979",
-"capacity": "",
-"official": {
-"price": 81400,
-"source": "https://nij.nikon.com/shop/g/g4960759915979/",
-"source_label": "ニコンダイレクト販売価格（税込）",
-"checked_at": "2026-12-29"
-},
-"stores": {
-"ichome": {
-"price": 50600,
-"condition": "印なし",
-"url": "/electricAppliance?category=PFxXn57xFyJoYCEN",
-"code": "8241"
-},
-"rudeya": {
-"price": 50600,
-"condition": "新品",
-"deduction": "店舗印あり買取不可",
-"url": "/product/item/7034",
-"code": "7034"
-},
-"morimori": {
-"price": 50600,
-"condition": "新品",
-"url": "/category/0506002/product/272749",
-"code": "272749"
-}
-},
-"best_price": 50600,
-"best_store": "ichome",
-"diff": -30800,
-"rate": 62.2,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 0,
-"updated_at": "2026-12-29",
-"jans": [
-"4960759915979"
 ]
 },
 {
@@ -34361,6 +34225,72 @@
 ]
 },
 {
+"id": "jan-4549995737455-1ab434",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJGH4X/A [ナチュラルチタニウムケース・ナチュラルミラネーゼループ]",
+"capacity": "",
+"official": {
+"price": 125800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 85000,
+"condition": "新品",
+"url": "/category/0303001/product/350541",
+"code": "350541"
+}
+},
+"best_price": 85000,
+"best_store": "morimori",
+"diff": -40800,
+"rate": 67.6,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737455"
+]
+},
+{
+"id": "jan-4549995737486-fab268",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJGL4X/A [ラディアントゴールドチタニウムケース・ラディアントゴールドミラネーゼループ]",
+"capacity": "",
+"official": {
+"price": 125800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 85000,
+"condition": "新品",
+"url": "/category/0303001/product/350540",
+"code": "350540"
+}
+},
+"best_price": 85000,
+"best_store": "morimori",
+"diff": -40800,
+"rate": 67.6,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737486"
+]
+},
+{
 "id": "jan-4960759906335-8faaf5",
 "category": "camera",
 "brand": "Nikon",
@@ -35127,6 +35057,72 @@
 ]
 },
 {
+"id": "jan-4549995737431-9e4152",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellular 42mm MJGF4X/A [ナチュラルチタニウムケース・ネイビーブルースポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 125800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350537",
+"code": "350537"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -43800,
+"rate": 65.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737431"
+]
+},
+{
+"id": "jan-4549995737448-fd6f66",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellular 42mm MJGG4X/A [ナチュラルチタニウムケース・ネイビーブルースポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 125800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350539",
+"code": "350539"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -43800,
+"rate": 65.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737448"
+]
+},
+{
 "id": "jan-4549995737462-d77775",
 "category": "watch",
 "brand": "Apple",
@@ -35157,6 +35153,39 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4549995737462"
+]
+},
+{
+"id": "jan-4549995737479-4f0386",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 42mm MJGK4X/A [ラディアントゴールドチタニウムケース・バーガンディスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 125800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350538",
+"code": "350538"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -43800,
+"rate": 65.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737479"
 ]
 },
 {
@@ -35585,7 +35614,7 @@
 "code": "830"
 },
 "morimori": {
-"price": 96900,
+"price": 96600,
 "condition": "新品",
 "url": "/category/0506002/product/41342",
 "code": "41342"
@@ -35598,7 +35627,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1100,
+"store_spread": 1400,
 "updated_at": "2026-12-29",
 "jans": [
 "4960759904850"
@@ -35624,20 +35653,20 @@
 "code": "6378"
 },
 "morimori": {
-"price": 80000,
+"price": 80100,
 "condition": "新品",
 "url": "/category/0506002/product/41334",
 "code": "41334"
 }
 },
-"best_price": 80000,
-"best_store": "ichome",
-"diff": -45400,
-"rate": 63.8,
+"best_price": 80100,
+"best_store": "morimori",
+"diff": -45300,
+"rate": 63.9,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 100,
 "updated_at": "2026-12-29",
 "jans": [
 "4960759149862"
@@ -36542,7 +36571,7 @@
 "code": "4588"
 },
 "morimori": {
-"price": 132600,
+"price": 131000,
 "condition": "新品",
 "url": "/category/0506003/product/202437",
 "code": "202437"
@@ -37496,7 +37525,7 @@
 "code": "1338"
 },
 "morimori": {
-"price": 117000,
+"price": 114000,
 "condition": "新品",
 "url": "/category/0506003/product/41901",
 "code": "41901"
@@ -37509,7 +37538,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1500,
+"store_spread": 4500,
 "updated_at": "2026-12-29",
 "jans": [
 "4548736074125"
@@ -37642,6 +37671,39 @@
 ]
 },
 {
+"id": "jan-4549995737493-fc94e3",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGM4X/A [ナチュラルチタニウムケース・ネイビーブルースポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350543",
+"code": "350543"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -52800,
+"rate": 60.8,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737493"
+]
+},
+{
 "id": "jan-4549995737509-d58a60",
 "category": "watch",
 "brand": "Apple",
@@ -37672,6 +37734,39 @@
 "updated_at": "2026-12-29",
 "jans": [
 "4549995737509"
+]
+},
+{
+"id": "jan-4549995737530-89cdd8",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGR4X/A [ラディアントゴールドチタニウムケース・バーガンディスポーツバンド S/M]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-29"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350542",
+"code": "350542"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -52800,
+"rate": 60.8,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995737530"
 ]
 },
 {
@@ -41733,20 +41828,20 @@
 "code": "1335"
 },
 "morimori": {
-"price": 113700,
+"price": 113000,
 "condition": "新品",
 "url": "/category/0506001/product/693",
 "code": "693"
 }
 },
-"best_price": 113700,
-"best_store": "morimori",
-"diff": -73300,
-"rate": 60.8,
+"best_price": 113600,
+"best_store": "ichome",
+"diff": -73400,
+"rate": 60.7,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 600,
 "updated_at": "2026-12-29",
 "jans": [
 "4549292063615"
@@ -42644,20 +42739,20 @@
 "code": "8174"
 },
 "morimori": {
-"price": 240100,
+"price": 235000,
 "condition": "新品",
 "url": "/category/0501002/product/318753",
 "code": "318753"
 }
 },
-"best_price": 240100,
-"best_store": "morimori",
-"diff": -81100,
-"rate": 74.8,
+"best_price": 240000,
+"best_store": "ichome",
+"diff": -81200,
+"rate": 74.7,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 5000,
 "updated_at": "2026-12-29",
 "jans": [
 "4960759920850"
@@ -45690,7 +45785,7 @@
 "code": "4159"
 },
 "morimori": {
-"price": 176200,
+"price": 179900,
 "condition": "新品",
 "url": "/category/0506001/product/191455",
 "code": "191455"
@@ -45703,7 +45798,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 53800,
+"store_spread": 50100,
 "updated_at": "2026-12-29",
 "jans": [
 "4549292222050"
@@ -45920,20 +46015,20 @@
 "code": "7288"
 },
 "morimori": {
-"price": 250000,
+"price": 250100,
 "condition": "新品",
 "url": "/category/0506002/product/289598",
 "code": "289598"
 }
 },
-"best_price": 250000,
-"best_store": "ichome",
-"diff": -118500,
-"rate": 67.8,
+"best_price": 250100,
+"best_store": "morimori",
+"diff": -118400,
+"rate": 67.9,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 100,
 "updated_at": "2026-12-29",
 "jans": [
 "4960759915955"
@@ -46039,20 +46134,20 @@
 "code": "5509"
 },
 "morimori": {
-"price": 370600,
+"price": 368000,
 "condition": "新品",
 "url": "/category/0506001/product/40646",
 "code": "40646"
 }
 },
-"best_price": 370600,
-"best_store": "morimori",
-"diff": -124400,
-"rate": 74.9,
+"best_price": 370500,
+"best_store": "ichome",
+"diff": -124500,
+"rate": 74.8,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 2500,
 "updated_at": "2026-12-29",
 "jans": [
 "4549292159608"
@@ -47771,12 +47866,6 @@
 "deduction": "店舗印あり買取不可",
 "url": "/product/item/4792",
 "code": "4792"
-},
-"morimori": {
-"price": 550000,
-"condition": "新品",
-"url": "/category/0501001/product/265757",
-"code": "265757"
 }
 },
 "best_price": 606500,
@@ -47785,8 +47874,8 @@
 "rate": 75.0,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
-"store_spread": 56500,
+"store_count": 2,
+"store_spread": 31500,
 "updated_at": "2026-12-29",
 "jans": [
 "4549292229226"
@@ -82806,20 +82895,20 @@
 "code": "6384"
 },
 "morimori": {
-"price": 72100,
+"price": 72000,
 "condition": "新品",
 "url": "/category/0506001/product/40647",
 "code": "40647"
 }
 },
-"best_price": 72100,
-"best_store": "morimori",
+"best_price": 72000,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
 "4549292168068"
@@ -98385,20 +98474,20 @@
 "code": "6929"
 },
 "morimori": {
-"price": 64500,
+"price": 64000,
 "condition": "新品",
 "url": "/category/0503002/product/331578",
 "code": "331578"
 }
 },
-"best_price": 64500,
+"best_price": 64000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 5500,
+"store_spread": 5000,
 "updated_at": "2026-12-29",
 "jans": [
 "6937224133099"
@@ -115020,7 +115109,7 @@
 "code": "4214"
 },
 "morimori": {
-"price": 41500,
+"price": 38100,
 "condition": "新品",
 "url": "/category/0506/product/40800",
 "code": "40800"
@@ -115033,7 +115122,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1500,
+"store_spread": 3400,
 "updated_at": "2026-12-29",
 "jans": [
 "4547410440386"
@@ -115357,20 +115446,20 @@
 "code": "5538"
 },
 "morimori": {
-"price": 246300,
+"price": 246600,
 "condition": "新品",
 "url": "/category/0506010/product/186759",
 "code": "186759"
 }
 },
-"best_price": 246500,
-"best_store": "ichome",
+"best_price": 246600,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 300,
+"store_spread": 400,
 "updated_at": "2026-12-29",
 "jans": [
 "4547410486803"
@@ -173554,7 +173643,7 @@
 },
 "stores": {
 "ichome": {
-"price": 58000,
+"price": 57000,
 "condition": "新品未使用",
 "url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
 "code": "7049"
@@ -173607,7 +173696,7 @@
 },
 "stores": {
 "ichome": {
-"price": 57400,
+"price": 57000,
 "condition": "新品未使用",
 "url": "/electricAppliance?category=bBNHyqptq0nqvbcg",
 "code": "11045"
@@ -173633,14 +173722,14 @@
 "code": "351019"
 }
 },
-"best_price": 57400,
+"best_price": 57000,
 "best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 2400,
+"store_spread": 2000,
 "updated_at": "2026-12-29",
 "jans": [
 "4902370555257"
@@ -174156,7 +174245,7 @@
 "code": "5"
 },
 "morimori": {
-"price": 3500,
+"price": 2900,
 "condition": "新品",
 "url": "/category/0104002/product/303",
 "code": "303"
@@ -174169,7 +174258,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 1500,
+"store_spread": 2100,
 "updated_at": "2026-12-29",
 "jans": [
 "4902370543278"
@@ -176285,20 +176374,20 @@
 "code": "7131"
 },
 "morimori": {
-"price": 40000,
+"price": 40300,
 "condition": "新品",
 "url": "/category/0506009/product/289581",
 "code": "289581"
 }
 },
-"best_price": 40200,
-"best_store": "ichome",
+"best_price": 40300,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 200,
+"store_spread": 100,
 "updated_at": "2026-12-29",
 "jans": [
 "4545350056643"
@@ -176324,20 +176413,20 @@
 "code": "7133"
 },
 "morimori": {
-"price": 32000,
+"price": 32100,
 "condition": "新品",
 "url": "/category/0506009/product/289582",
 "code": "289582"
 }
 },
-"best_price": 32000,
-"best_store": "ichome",
+"best_price": 32100,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 100,
 "updated_at": "2026-12-29",
 "jans": [
 "4545350056711"
@@ -237363,20 +237452,20 @@
 "code": "6178"
 },
 "morimori": {
-"price": 132600,
+"price": 130100,
 "condition": "新品",
 "url": "/category/0506010/product/207913",
 "code": "207913"
 }
 },
-"best_price": 132600,
-"best_store": "morimori",
+"best_price": 132500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 100,
+"store_spread": 2400,
 "updated_at": "2026-12-29",
 "jans": [
 "0085126941420"
@@ -237455,20 +237544,20 @@
 "code": "4721"
 },
 "morimori": {
-"price": 156000,
+"price": 160600,
 "condition": "新品",
 "url": "/category/0506003/product/208777",
 "code": "208777"
 }
 },
-"best_price": 160500,
-"best_store": "ichome",
+"best_price": 160600,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 14500,
+"store_spread": 14600,
 "updated_at": "2026-12-29",
 "jans": [
 "0085126612658"
@@ -237579,7 +237668,7 @@
 "code": "4408"
 },
 "morimori": {
-"price": 31700,
+"price": 31400,
 "condition": "新品",
 "url": "/category/0506004/product/41648",
 "code": "41648"
@@ -237727,12 +237816,6 @@
 "condition": "印なし",
 "url": "/electricAppliance?category=hnNOVaYVuxHkPrkf",
 "code": "9014"
-},
-"morimori": {
-"price": 116000,
-"condition": "新品",
-"url": "/category/0506004/product/335645",
-"code": "335645"
 }
 },
 "best_price": 116000,
@@ -237741,7 +237824,7 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
+"store_count": 1,
 "store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
@@ -238278,7 +238361,7 @@
 "code": "1336"
 },
 "morimori": {
-"price": 85000,
+"price": 83000,
 "condition": "新品",
 "url": "/category/0506004/product/41711",
 "code": "41711"
@@ -238291,7 +238374,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1000,
+"store_spread": 3000,
 "updated_at": "2026-12-29",
 "jans": [
 "0085126322656"
@@ -259174,7 +259257,7 @@
 "code": "4205"
 },
 "morimori": {
-"price": 122000,
+"price": 122500,
 "condition": "新品",
 "url": "/category/0506007/product/188327",
 "code": "188327"
@@ -259187,7 +259270,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1500,
+"store_spread": 1000,
 "updated_at": "2026-12-29",
 "jans": [
 "4960371006895"
@@ -259266,7 +259349,7 @@
 "code": "6007"
 },
 "morimori": {
-"price": 92500,
+"price": 92000,
 "condition": "新品",
 "url": "/category/0506007/product/296691",
 "code": "296691"
@@ -260063,7 +260146,7 @@
 "code": "1393"
 },
 "morimori": {
-"price": 42000,
+"price": 41500,
 "condition": "新品",
 "url": "/category/0506/product/41773",
 "code": "41773"
@@ -260076,7 +260159,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 1300,
+"store_spread": 1800,
 "updated_at": "2026-12-29",
 "jans": [
 "4960371006727"
@@ -293485,13 +293568,13 @@
 },
 "stores": {
 "morimori": {
-"price": 21300,
+"price": 21500,
 "condition": "新品",
 "url": "/category/0506003/product/263989",
 "code": "263989"
 }
 },
-"best_price": 21300,
+"best_price": 21500,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -332186,6 +332269,142 @@
 ]
 },
 {
+"id": "jan-4549995677485-6a486b",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 17e 256GB",
+"capacity": "256GB",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"ichome": {
+"price": 114000,
+"condition": "未開封",
+"url": "/productDetail/1444/2073",
+"code": "1444"
+},
+"rudeya": {
+"price": 114000,
+"condition": "新品",
+"deduction": "郵送買取 +300円",
+"url": "/product/item/6696",
+"code": "6696",
+"count": 3
+},
+"morimori": {
+"price": 114500,
+"condition": "新品",
+"url": "/category/0301067/product/318763",
+"code": "318763",
+"count": 3
+},
+"mobile": {
+"price": 114000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 114000
+},
+{
+"label": "simfree開封",
+"price": 85000
+}
+],
+"deduction": "△-11000",
+"url": "/Prod/1/01",
+"code": "S012090",
+"count": 2
+}
+},
+"best_price": 114500,
+"best_store": "morimori",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 500,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995677485",
+"4549995677539",
+"4549995677584"
+]
+},
+{
+"id": "jan-4549995677638-ae7f01",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 17e 512GB",
+"capacity": "512GB",
+"official": {
+"price": null,
+"source": "",
+"source_label": "",
+"checked_at": ""
+},
+"stores": {
+"ichome": {
+"price": 118000,
+"condition": "未開封",
+"url": "/productDetail/1445/2075",
+"code": "1445"
+},
+"rudeya": {
+"price": 118000,
+"condition": "新品",
+"deduction": "郵送買取 +300円",
+"url": "/product/item/6699",
+"code": "6699",
+"count": 3
+},
+"morimori": {
+"price": 134200,
+"condition": "新品",
+"url": "/category/0301067/product/318768",
+"code": "318768",
+"count": 3
+},
+"mobile": {
+"price": 117000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 117000
+},
+{
+"label": "simfree開封",
+"price": 100000
+}
+],
+"deduction": "△-2000",
+"url": "/Prod/1/01",
+"code": "S012091",
+"count": 2
+}
+},
+"best_price": 134200,
+"best_store": "morimori",
+"diff": null,
+"rate": null,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 17200,
+"updated_at": "2026-12-29",
+"jans": [
+"4549995677638",
+"4549995677683",
+"4549995677737"
+]
+},
+{
 "id": "jan-0885155015785-fd1d38",
 "category": "other",
 "brand": "",
@@ -337776,7 +337995,7 @@
 "code": "3637"
 },
 "morimori": {
-"price": 201000,
+"price": 199000,
 "condition": "新品",
 "url": "/category/0501003/product/180181",
 "code": "180181"
@@ -341152,7 +341371,7 @@
 "code": "4762"
 },
 "morimori": {
-"price": 332500,
+"price": 310100,
 "condition": "新品",
 "url": "/category/0506001/product/40642",
 "code": "40642"
@@ -344852,7 +345071,7 @@
 "code": "3842"
 },
 "morimori": {
-"price": 115200,
+"price": 114200,
 "condition": "新品",
 "url": "/category/0506007/product/186762",
 "code": "186762"
@@ -349661,20 +349880,20 @@
 "code": "10791"
 },
 "morimori": {
-"price": 5350,
+"price": 4000,
 "condition": "新品",
 "url": "/category/0104002/product/349697",
 "code": "349697"
 }
 },
-"best_price": 5350,
-"best_store": "morimori",
+"best_price": 5300,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 50,
+"store_spread": 1300,
 "updated_at": "2026-12-29",
 "jans": [
 "4988601012287"
@@ -349860,7 +350079,7 @@
 "code": "6953"
 },
 "morimori": {
-"price": 4000,
+"price": 4350,
 "condition": "新品",
 "url": "/category/0104002/product/338351",
 "code": "338351"
@@ -349873,7 +350092,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 800,
+"store_spread": 450,
 "updated_at": "2026-12-29",
 "jans": [
 "4902370554359"
@@ -425855,22 +426074,16 @@
 "deduction": "ビニール未開封のみ。",
 "url": "/product/item/5908",
 "code": "5908"
-},
-"morimori": {
-"price": 4050,
-"condition": "新品",
-"url": "/category/0104002/product/294583",
-"code": "294583"
 }
 },
-"best_price": 4050,
-"best_store": "morimori",
+"best_price": 3500,
+"best_store": "rudeya",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 550,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
 "4571237661242"
@@ -427306,20 +427519,20 @@
 "code": "3693"
 },
 "morimori": {
-"price": 71600,
+"price": 71000,
 "condition": "新品",
 "url": "/category/0506010/product/177203",
 "code": "177203"
 }
 },
-"best_price": 71600,
-"best_store": "morimori",
+"best_price": 71500,
+"best_store": "ichome",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 100,
+"store_spread": 500,
 "updated_at": "2026-12-29",
 "jans": [
 "4547410493856"
@@ -480631,12 +480844,6 @@
 "deduction": "ビニール未開封のみ",
 "url": "/product/item/5656",
 "code": "5656"
-},
-"morimori": {
-"price": 2850,
-"condition": "新品",
-"url": "/category/0104002/product/290844",
-"code": "290844"
 }
 },
 "best_price": 2900,
@@ -480645,8 +480852,8 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 50,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-29",
 "jans": [
 "4535506303875"
