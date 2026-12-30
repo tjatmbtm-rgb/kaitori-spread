@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-30T10:33+09:00",
-"fetched_at": "2026-12-30T10:33+09:00",
+"generated_at": "2026-12-30T13:21+09:00",
+"fetched_at": "2026-12-30T13:21+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -24,21 +24,21 @@
 "updated_label": "2026年12月30日取得"
 }
 },
-"count": 12800,
-"with_official": 1115,
+"count": 12804,
+"with_official": 1119,
 "both": 5913,
 "plus": 68,
 "store_counts": {
 "ichome": 7321,
 "mobile": 1780,
 "rudeya": 3170,
-"morimori": 9276
+"morimori": 9281
 },
 "offer_counts": {
 "ichome": 7332,
 "mobile": 2113,
 "rudeya": 3466,
-"morimori": 9704
+"morimori": 9709
 },
 "categories": {
 "other": 3288,
@@ -53,7 +53,7 @@
 "card": 522,
 "car": 438,
 "pc": 370,
-"watch": 350,
+"watch": 354,
 "housing": 329,
 "av": 216,
 "ipad": 207,
@@ -23839,7 +23839,7 @@
 "code": "7458"
 },
 "morimori": {
-"price": 53000,
+"price": 52000,
 "condition": "新品",
 "url": "/category/0303001/product/344599",
 "code": "344599"
@@ -23852,7 +23852,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1000,
+"store_spread": 2000,
 "updated_at": "2026-12-30",
 "jans": [
 "4549995737066"
@@ -26510,7 +26510,7 @@
 "capacity": "",
 "official": {
 "price": 55800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-cellularモデル-ミッドナイト-アルミニウム-ネイビーブルー-スポーツバンド-m-l-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2026-12-30"
 },
@@ -34662,6 +34662,39 @@
 ]
 },
 {
+"id": "jan-4549995737516-aa9504",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGP4X/A [ナチュラルチタニウムケース・ナチュラルミラネーゼループ S/M]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-30"
+},
+"stores": {
+"morimori": {
+"price": 92000,
+"condition": "新品",
+"url": "/category/0303001/product/350547",
+"code": "350547"
+}
+},
+"best_price": 92000,
+"best_store": "morimori",
+"diff": -42800,
+"rate": 68.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-30",
+"jans": [
+"4549995737516"
+]
+},
+{
 "id": "jan-4549995737523-9e38d7",
 "category": "watch",
 "brand": "Apple",
@@ -34692,6 +34725,39 @@
 "updated_at": "2026-12-30",
 "jans": [
 "4549995737523"
+]
+},
+{
+"id": "jan-4549995737554-b1f7d8",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGU4X/A [ラディアントゴールドチタニウムケース・ラディアントゴールドミラネーゼループ S/M]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-30"
+},
+"stores": {
+"morimori": {
+"price": 92000,
+"condition": "新品",
+"url": "/category/0303001/product/350546",
+"code": "350546"
+}
+},
+"best_price": 92000,
+"best_store": "morimori",
+"diff": -42800,
+"rate": 68.2,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-30",
+"jans": [
+"4549995737554"
 ]
 },
 {
@@ -37598,6 +37664,39 @@
 ]
 },
 {
+"id": "jan-4549995737509-d58a60",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGN4X/A [ナチュラルチタニウムケース・ネイビーブルースポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-30"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350545",
+"code": "350545"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -52800,
+"rate": 60.8,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-30",
+"jans": [
+"4549995737509"
+]
+},
+{
 "id": "jan-4549995737530-89cdd8",
 "category": "watch",
 "brand": "Apple",
@@ -37628,6 +37727,39 @@
 "updated_at": "2026-12-30",
 "jans": [
 "4549995737530"
+]
+},
+{
+"id": "jan-4549995737547-6c07cd",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Apple Watch Series 12 GPS+Cellularモデル 46mm MJGT4X/A [ラディアントゴールドチタニウムケース・バーガンディスポーツバンド M/L]",
+"capacity": "",
+"official": {
+"price": 134800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-30"
+},
+"stores": {
+"morimori": {
+"price": 82000,
+"condition": "新品",
+"url": "/category/0303001/product/350544",
+"code": "350544"
+}
+},
+"best_price": 82000,
+"best_store": "morimori",
+"diff": -52800,
+"rate": 60.8,
+"caution": false,
+"caution_note": "",
+"store_count": 1,
+"store_spread": 0,
+"updated_at": "2026-12-30",
+"jans": [
+"4549995737547"
 ]
 },
 {
@@ -229307,8 +229439,8 @@
 "morimori": {
 "price": 24900,
 "condition": "新品",
-"url": "/category/0304007/product/316225",
-"code": "316225",
+"url": "/category/0304007/product/316223",
+"code": "316223",
 "count": 3
 }
 },
@@ -352761,6 +352893,12 @@
 "deduction": "ビニール未開封のみ。",
 "url": "/product/item/7746",
 "code": "7746"
+},
+"morimori": {
+"price": 11600,
+"condition": "新品",
+"url": "/category/0101002/product/349631",
+"code": "349631"
 }
 },
 "best_price": 12100,
@@ -352769,7 +352907,7 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
+"store_count": 4,
 "store_spread": 1100,
 "updated_at": "2026-12-30",
 "jans": [
