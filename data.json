@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-30T13:21+09:00",
-"fetched_at": "2026-12-30T13:21+09:00",
+"generated_at": "2026-12-30T16:21+09:00",
+"fetched_at": "2026-12-30T16:21+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -24,24 +24,24 @@
 "updated_label": "2026年12月30日取得"
 }
 },
-"count": 12804,
+"count": 12802,
 "with_official": 1119,
-"both": 5913,
+"both": 5908,
 "plus": 68,
 "store_counts": {
 "ichome": 7321,
 "mobile": 1780,
 "rudeya": 3170,
-"morimori": 9281
+"morimori": 9271
 },
 "offer_counts": {
 "ichome": 7332,
 "mobile": 2113,
 "rudeya": 3466,
-"morimori": 9709
+"morimori": 9699
 },
 "categories": {
-"other": 3288,
+"other": 3286,
 "camera": 1227,
 "pcparts": 1160,
 "beauty": 861,
@@ -11834,7 +11834,7 @@
 "code": "6660"
 },
 "morimori": {
-"price": 31500,
+"price": 31400,
 "condition": "新品",
 "url": "/category/0602001/product/318748",
 "code": "318748"
@@ -11847,7 +11847,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 0,
+"store_spread": 100,
 "updated_at": "2026-12-30",
 "jans": [
 "4548736171763"
@@ -12008,12 +12008,6 @@
 "deduction": "新品未開封のみ 粘着力が強いシールまたは剥がす際に跡が残るシールは-1,000円～",
 "url": "/product/item/5184",
 "code": "5184"
-},
-"morimori": {
-"price": 5000,
-"condition": "新品",
-"url": "/category/0602001/product/274124",
-"code": "274124"
 }
 },
 "best_price": 5600,
@@ -12022,8 +12016,8 @@
 "rate": 56.6,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
-"store_spread": 600,
+"store_count": 2,
+"store_spread": 100,
 "updated_at": "2026-12-30",
 "jans": [
 "4548736161429"
@@ -131449,7 +131443,7 @@
 "code": "5957"
 },
 "morimori": {
-"price": 8500,
+"price": 8000,
 "condition": "新品",
 "url": "/category/0602001/product/199027",
 "code": "199027"
@@ -131462,7 +131456,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 0,
+"store_spread": 500,
 "updated_at": "2026-12-30",
 "jans": [
 "6942103112232"
@@ -145556,12 +145550,6 @@
 "deduction": "新品未開封のみ 並行輸入品買取不可 JANコードをご確認ください。",
 "url": "/product/item/5246",
 "code": "5246"
-},
-"morimori": {
-"price": 21000,
-"condition": "新品",
-"url": "/category/0602001/product/274200",
-"code": "274200"
 }
 },
 "best_price": 21500,
@@ -145570,7 +145558,7 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
+"store_count": 2,
 "store_spread": 500,
 "updated_at": "2026-12-30",
 "jans": [
@@ -146584,12 +146572,6 @@
 "condition": "新品",
 "url": "/electricAppliance?category=OcyMVqw2OM37aZVY",
 "code": "6927"
-},
-"morimori": {
-"price": 10300,
-"condition": "新品",
-"url": "/category/0602001/product/282395",
-"code": "282395"
 }
 },
 "best_price": 10500,
@@ -146598,8 +146580,8 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 200,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-30",
 "jans": [
 "4975769482144"
@@ -146623,12 +146605,6 @@
 "condition": "新品",
 "url": "/electricAppliance?category=OcyMVqw2OM37aZVY",
 "code": "6929"
-},
-"morimori": {
-"price": 9700,
-"condition": "新品",
-"url": "/category/0602001/product/282396",
-"code": "282396"
 }
 },
 "best_price": 10500,
@@ -146637,8 +146613,8 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 800,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-30",
 "jans": [
 "4975769482151"
@@ -146740,12 +146716,6 @@
 "condition": "新品",
 "url": "/electricAppliance?category=OcyMVqw2OM37aZVY",
 "code": "6930"
-},
-"morimori": {
-"price": 10300,
-"condition": "新品",
-"url": "/category/0602001/product/282399",
-"code": "282399"
 }
 },
 "best_price": 10500,
@@ -146754,8 +146724,8 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 200,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-30",
 "jans": [
 "4975769482182"
@@ -237299,12 +237269,6 @@
 "deduction": "新品未開封のみ",
 "url": "/product/item/5982",
 "code": "5982"
-},
-"morimori": {
-"price": 12900,
-"condition": "新品",
-"url": "/category/0602001/product/297109",
-"code": "297109"
 }
 },
 "best_price": 13000,
@@ -237313,7 +237277,7 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 3,
+"store_count": 2,
 "store_spread": 1000,
 "updated_at": "2026-12-30",
 "jans": [
@@ -243483,7 +243447,7 @@
 "code": "S008269"
 },
 "morimori": {
-"price": 4500,
+"price": 4450,
 "condition": "新品",
 "url": "/category/0602001/product/279700",
 "code": "279700"
@@ -243496,7 +243460,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 500,
+"store_spread": 550,
 "updated_at": "2026-12-30",
 "jans": [
 "4548736156470"
@@ -255046,22 +255010,16 @@
 "deduction": "新品未開封のみ",
 "url": "/product/item/7490",
 "code": "7490"
-},
-"morimori": {
-"price": 10600,
-"condition": "新品",
-"url": "/category/0602001/product/347337",
-"code": "347337"
 }
 },
-"best_price": 10600,
-"best_store": "morimori",
+"best_price": 10500,
+"best_store": "rudeya",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 100,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-30",
 "jans": [
 "4571604941977"
@@ -293944,39 +293902,6 @@
 "updated_at": "2026-12-30",
 "jans": [
 "4968929220281"
-]
-},
-{
-"id": "jan-4968929231140-cd2740",
-"category": "other",
-"brand": "JBL",
-"name": "[予約必須] JBL TOUR ONE M3 [グリーン]",
-"capacity": "",
-"official": {
-"price": null,
-"source": "",
-"source_label": "",
-"checked_at": ""
-},
-"stores": {
-"morimori": {
-"price": 23500,
-"condition": "新品",
-"url": "/category/0602001/product/341600",
-"code": "341600"
-}
-},
-"best_price": 23500,
-"best_store": "morimori",
-"diff": null,
-"rate": null,
-"caution": false,
-"caution_note": "",
-"store_count": 1,
-"store_spread": 0,
-"updated_at": "2026-12-30",
-"jans": [
-"4968929231140"
 ]
 },
 {
@@ -365415,12 +365340,6 @@
 "condition": "新品",
 "url": "/electricAppliance?category=20477469",
 "code": "4419"
-},
-"morimori": {
-"price": 12200,
-"condition": "新品",
-"url": "/category/0602001/product/149689",
-"code": "149689"
 }
 },
 "best_price": 12500,
@@ -365429,8 +365348,8 @@
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 2,
-"store_spread": 300,
+"store_count": 1,
+"store_spread": 0,
 "updated_at": "2026-12-30",
 "jans": [
 "4961310158200"
@@ -442348,39 +442267,6 @@
 "updated_at": "2026-12-30",
 "jans": [
 "4957812731065"
-]
-},
-{
-"id": "jan-4957812694223-cf7054",
-"category": "other",
-"brand": "",
-"name": "ヤマハ SR-B30A(B) [ブラック]",
-"capacity": "",
-"official": {
-"price": null,
-"source": "",
-"source_label": "",
-"checked_at": ""
-},
-"stores": {
-"morimori": {
-"price": 18000,
-"condition": "新品",
-"url": "/category/0602005/product/181982",
-"code": "181982"
-}
-},
-"best_price": 18000,
-"best_store": "morimori",
-"diff": null,
-"rate": null,
-"caution": false,
-"caution_note": "",
-"store_count": 1,
-"store_spread": 0,
-"updated_at": "2026-12-30",
-"jans": [
-"4957812694223"
 ]
 },
 {
