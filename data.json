@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2026-12-31T10:31+09:00",
-"fetched_at": "2026-12-31T10:31+09:00",
+"generated_at": "2026-12-31T13:17+09:00",
+"fetched_at": "2026-12-31T13:17+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -38,7 +38,7 @@
 "ichome": 7332,
 "mobile": 2113,
 "rudeya": 3466,
-"morimori": 9729
+"morimori": 9725
 },
 "categories": {
 "other": 3291,
@@ -13760,7 +13760,7 @@
 "code": "5796"
 },
 "morimori": {
-"price": 53100,
+"price": 52900,
 "condition": "新品",
 "url": "/category/0104001/product/295062",
 "code": "295062"
@@ -13773,7 +13773,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 1400,
+"store_spread": 1600,
 "updated_at": "2026-12-31",
 "jans": [
 "4902370553024"
@@ -16236,52 +16236,6 @@
 ]
 },
 {
-"id": "jan-4948872416603-cea5f5",
-"category": "game",
-"brand": "",
-"name": "PS5 Edge コントローラー ブラック CFI-ZCP1J01",
-"capacity": "",
-"official": {
-"price": 34980,
-"source": "https://blog.ja.playstation.com/2025/12/15/20251215-ps5/",
-"source_label": "PlayStation公式（PS5 カタログ 2026/8/7）",
-"checked_at": "2026-12-31"
-},
-"stores": {
-"ichome": {
-"price": 24500,
-"condition": "新品未開封",
-"url": "/electricAppliance?category=x0kjjQBj7E1bfPNT",
-"code": "6366"
-},
-"rudeya": {
-"price": 24500,
-"condition": "新品",
-"deduction": "未開封品のみ買取可 ※旧型です。JANまたは型番をご確認ください。",
-"url": "/product/item/5514",
-"code": "5514"
-},
-"morimori": {
-"price": 26500,
-"condition": "新品",
-"url": "/category/0101003/product/286781",
-"code": "286781"
-}
-},
-"best_price": 26500,
-"best_store": "morimori",
-"diff": -8480,
-"rate": 75.8,
-"caution": false,
-"caution_note": "",
-"store_count": 3,
-"store_spread": 2000,
-"updated_at": "2026-12-31",
-"jans": [
-"4948872416603"
-]
-},
-{
 "id": "jan-4550719162293-5c4e68",
 "category": "beauty",
 "brand": "Panasonic",
@@ -16929,6 +16883,52 @@
 "4549995734157",
 "4549995734164",
 "4549995734171"
+]
+},
+{
+"id": "jan-4948872416603-cea5f5",
+"category": "game",
+"brand": "",
+"name": "PS5 Edge コントローラー ブラック CFI-ZCP1J01",
+"capacity": "",
+"official": {
+"price": 34980,
+"source": "https://blog.ja.playstation.com/2025/12/15/20251215-ps5/",
+"source_label": "PlayStation公式（PS5 カタログ 2026/8/7）",
+"checked_at": "2026-12-31"
+},
+"stores": {
+"ichome": {
+"price": 24500,
+"condition": "新品未開封",
+"url": "/electricAppliance?category=x0kjjQBj7E1bfPNT",
+"code": "6366"
+},
+"rudeya": {
+"price": 24500,
+"condition": "新品",
+"deduction": "未開封品のみ買取可 ※旧型です。JANまたは型番をご確認ください。",
+"url": "/product/item/5514",
+"code": "5514"
+},
+"morimori": {
+"price": 25500,
+"condition": "新品",
+"url": "/category/0101003/product/286781",
+"code": "286781"
+}
+},
+"best_price": 25500,
+"best_store": "morimori",
+"diff": -9480,
+"rate": 72.9,
+"caution": false,
+"caution_note": "",
+"store_count": 3,
+"store_spread": 1000,
+"updated_at": "2026-12-31",
+"jans": [
+"4948872416603"
 ]
 },
 {
@@ -18384,74 +18384,6 @@
 ]
 },
 {
-"id": "jan-4549995677485-6a486b",
-"category": "iphone",
-"brand": "Apple",
-"name": "iPhone 17e 256GB",
-"capacity": "256GB",
-"official": {
-"price": 124800,
-"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2026-12-31"
-},
-"stores": {
-"ichome": {
-"price": 114000,
-"condition": "未開封",
-"url": "/productDetail/1444/2073",
-"code": "1444"
-},
-"rudeya": {
-"price": 114000,
-"condition": "新品",
-"deduction": "郵送買取 +300円",
-"url": "/product/item/6696",
-"code": "6696",
-"count": 3
-},
-"morimori": {
-"price": 114500,
-"condition": "新品",
-"url": "/category/0301067/product/318765",
-"code": "318765",
-"count": 3
-},
-"mobile": {
-"price": 114000,
-"condition": "simfree未開封",
-"conditions": [
-{
-"label": "simfree未開封",
-"price": 114000
-},
-{
-"label": "simfree開封",
-"price": 85000
-}
-],
-"deduction": "△-11000",
-"url": "/Prod/1/01",
-"code": "S012090",
-"count": 2
-}
-},
-"best_price": 114500,
-"best_store": "morimori",
-"diff": -10300,
-"rate": 91.7,
-"caution": false,
-"caution_note": "",
-"store_count": 4,
-"store_spread": 500,
-"updated_at": "2026-12-31",
-"jans": [
-"4549995677485",
-"4549995677539",
-"4549995677584"
-]
-},
-{
 "id": "jan-4549995734188-c7a723",
 "category": "iphone",
 "brand": "Apple",
@@ -18952,6 +18884,74 @@
 "4549995532517",
 "4549995532562",
 "4549995532616"
+]
+},
+{
+"id": "jan-4549995677485-6a486b",
+"category": "iphone",
+"brand": "Apple",
+"name": "iPhone 17e 256GB",
+"capacity": "256GB",
+"official": {
+"price": 124800,
+"source": "https://www.apple.com/jp/shop/buy-iphone/iphone-17e",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2026-12-31"
+},
+"stores": {
+"ichome": {
+"price": 114000,
+"condition": "未開封",
+"url": "/productDetail/1444/2073",
+"code": "1444"
+},
+"rudeya": {
+"price": 114000,
+"condition": "新品",
+"deduction": "郵送買取 +300円",
+"url": "/product/item/6696",
+"code": "6696",
+"count": 3
+},
+"morimori": {
+"price": 114000,
+"condition": "新品",
+"url": "/category/0301067/product/318764",
+"code": "318764",
+"count": 3
+},
+"mobile": {
+"price": 114000,
+"condition": "simfree未開封",
+"conditions": [
+{
+"label": "simfree未開封",
+"price": 114000
+},
+{
+"label": "simfree開封",
+"price": 85000
+}
+],
+"deduction": "△-11000",
+"url": "/Prod/1/01",
+"code": "S012090",
+"count": 2
+}
+},
+"best_price": 114000,
+"best_store": "ichome",
+"diff": -10800,
+"rate": 91.3,
+"caution": false,
+"caution_note": "",
+"store_count": 4,
+"store_spread": 0,
+"updated_at": "2026-12-31",
+"jans": [
+"4549995677485",
+"4549995677539",
+"4549995677584"
 ]
 },
 {
@@ -19471,7 +19471,7 @@
 "capacity": "",
 "official": {
 "price": 46800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-gpsモデル-スターライト-アルミニウム-サンド-スポーツバンド-m-l-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2026-12-31"
 },
@@ -23790,8 +23790,8 @@
 "morimori": {
 "price": 54000,
 "condition": "新品",
-"url": "/category/0303001/product/344593",
-"code": "344593",
+"url": "/category/0303001/product/344594",
+"code": "344594",
 "count": 5
 }
 },
@@ -23973,8 +23973,8 @@
 "morimori": {
 "price": 142000,
 "condition": "新品",
-"url": "/category/0301063/product/299600",
-"code": "299600",
+"url": "/category/0301063/product/299604",
+"code": "299604",
 "count": 5
 },
 "mobile": {
@@ -26250,7 +26250,7 @@
 "condition": "新品",
 "url": "/category/0304007/product/343331",
 "code": "343331",
-"count": 3
+"count": 2
 }
 },
 "best_price": 68500,
@@ -26510,7 +26510,7 @@
 "capacity": "",
 "official": {
 "price": 55800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-cellularモデル-ミッドナイト-アルミニウム-ネイビーブルー-スポーツバンド-m-l-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2026-12-31"
 },
@@ -38070,8 +38070,8 @@
 "morimori": {
 "price": 136000,
 "condition": "新品",
-"url": "/category/0301064/product/299611",
-"code": "299611",
+"url": "/category/0301064/product/299610",
+"code": "299610",
 "count": 4
 },
 "mobile": {
@@ -45221,11 +45221,10 @@
 "count": 2
 },
 "morimori": {
-"price": 160000,
+"price": 158000,
 "condition": "新品",
-"url": "/category/0304001/product/299542",
-"code": "299542",
-"count": 2
+"url": "/category/0304001/product/299541",
+"code": "299541"
 }
 },
 "best_price": 161000,
@@ -126857,7 +126856,7 @@
 "count": 4
 },
 "morimori": {
-"price": 15200,
+"price": 15500,
 "condition": "新品",
 "url": "/category/0303006/product/338983",
 "code": "338983",
@@ -229563,8 +229562,7 @@
 "price": 24900,
 "condition": "新品",
 "url": "/category/0304007/product/316223",
-"code": "316223",
-"count": 3
+"code": "316223"
 }
 },
 "best_price": 24900,
