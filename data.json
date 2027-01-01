@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2027-01-01T16:14+09:00",
-"fetched_at": "2027-01-01T16:14+09:00",
+"generated_at": "2027-01-01T19:14+09:00",
+"fetched_at": "2027-01-01T19:14+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -292493,13 +292493,13 @@
 },
 "stores": {
 "morimori": {
-"price": 200000,
+"price": 190000,
 "condition": "新品",
 "url": "/category/0504/product/295056",
 "code": "295056"
 }
 },
-"best_price": 200000,
+"best_price": 190000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
