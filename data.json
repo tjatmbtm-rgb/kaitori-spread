@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2027-01-01T13:15+09:00",
-"fetched_at": "2027-01-01T13:15+09:00",
+"generated_at": "2027-01-01T16:14+09:00",
+"fetched_at": "2027-01-01T16:14+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -26,19 +26,19 @@
 },
 "count": 12807,
 "with_official": 1119,
-"both": 5926,
+"both": 5927,
 "plus": 68,
 "store_counts": {
 "ichome": 7321,
 "mobile": 1780,
 "rudeya": 3170,
-"morimori": 9300
+"morimori": 9301
 },
 "offer_counts": {
 "ichome": 7332,
 "mobile": 2113,
 "rudeya": 3466,
-"morimori": 9728
+"morimori": 9729
 },
 "categories": {
 "other": 3291,
@@ -19471,7 +19471,7 @@
 "capacity": "",
 "official": {
 "price": 46800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-gpsモデル-スターライト-アルミニウム-サンド-スポーツバンド-m-l-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2027-01-01"
 },
@@ -442385,16 +442385,22 @@
 "deduction": "ビニール未開封のみ。",
 "url": "/product/item/6727",
 "code": "6727"
+},
+"morimori": {
+"price": 2650,
+"condition": "新品",
+"url": "/category/0101002/product/316232",
+"code": "316232"
 }
 },
-"best_price": 2600,
-"best_store": "rudeya",
+"best_price": 2650,
+"best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
-"store_count": 1,
-"store_spread": 0,
+"store_count": 2,
+"store_spread": 50,
 "updated_at": "2027-01-01",
 "jans": [
 "4976219137737"
