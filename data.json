@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2027-01-02T10:31+09:00",
-"fetched_at": "2027-01-02T10:31+09:00",
+"generated_at": "2027-01-02T13:20+09:00",
+"fetched_at": "2027-01-02T13:20+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -6879,7 +6879,7 @@
 "code": "5251"
 },
 "morimori": {
-"price": 10000,
+"price": 9000,
 "condition": "新品",
 "url": "/category/0101003/product/194147",
 "code": "194147"
@@ -6892,7 +6892,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 100,
+"store_spread": 1000,
 "updated_at": "2027-01-02",
 "jans": [
 "4948872416030"
@@ -16838,8 +16838,9 @@
 },
 "stores": {
 "ichome": {
-"price": 210500,
+"price": 209500,
 "condition": "未開封",
+"deduction": "シルバー-3000",
 "url": "/productDetail/1652/2312",
 "code": "1652"
 },
@@ -16870,7 +16871,7 @@
 }
 },
 "best_price": 210500,
-"best_store": "ichome",
+"best_store": "mobile",
 "diff": -9300,
 "rate": 95.8,
 "caution": false,
@@ -17709,7 +17710,7 @@
 },
 "stores": {
 "ichome": {
-"price": 460000,
+"price": 455000,
 "condition": "未開封",
 "url": "/productDetail/1658/2330",
 "code": "1658"
@@ -17741,13 +17742,13 @@
 }
 },
 "best_price": 460000,
-"best_store": "ichome",
+"best_store": "mobile",
 "diff": -9800,
 "rate": 97.9,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 1000,
+"store_spread": 5000,
 "updated_at": "2027-01-02",
 "jans": [
 "4549995732849",
@@ -18288,7 +18289,7 @@
 },
 "stores": {
 "ichome": {
-"price": 31500,
+"price": 30500,
 "condition": "未開封",
 "url": "/productDetail/1377/1945",
 "code": "1377"
@@ -18318,13 +18319,13 @@
 }
 },
 "best_price": 31500,
-"best_store": "ichome",
+"best_store": "rudeya",
 "diff": -10300,
 "rate": 75.4,
 "caution": false,
 "caution_note": "",
 "store_count": 4,
-"store_spread": 500,
+"store_spread": 1000,
 "updated_at": "2027-01-02",
 "jans": [
 "4549995615388",
@@ -18397,7 +18398,7 @@
 },
 "stores": {
 "ichome": {
-"price": 244500,
+"price": 243500,
 "condition": "未開封",
 "deduction": "シルバー-2000",
 "url": "/productDetail/1653/2315",
@@ -18431,13 +18432,13 @@
 }
 },
 "best_price": 244500,
-"best_store": "ichome",
+"best_store": "mobile",
 "diff": -10300,
 "rate": 96.0,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 900,
+"store_spread": 1000,
 "updated_at": "2027-01-02",
 "jans": [
 "4549995734188",
@@ -18462,6 +18463,7 @@
 "ichome": {
 "price": 354500,
 "condition": "未開封",
+"deduction": "スターホワイト-500",
 "url": "/productDetail/1656/2324",
 "code": "1656"
 },
@@ -18968,8 +18970,9 @@
 },
 "stores": {
 "ichome": {
-"price": 264000,
+"price": 263000,
 "condition": "未開封",
+"deduction": "シルバー-1000",
 "url": "/productDetail/1649/2303",
 "code": "1649"
 },
@@ -19000,7 +19003,7 @@
 }
 },
 "best_price": 264000,
-"best_store": "ichome",
+"best_store": "mobile",
 "diff": -10800,
 "rate": 96.1,
 "caution": false,
@@ -20590,7 +20593,7 @@
 "ichome": {
 "price": 332000,
 "condition": "未開封",
-"deduction": "シルバー-1000,バーガンディ-2000",
+"deduction": "ブラック,バーガンディ-1000,シルバー-2000",
 "url": "/productDetail/1650/2306",
 "code": "1650"
 },
@@ -24998,50 +25001,6 @@
 ]
 },
 {
-"id": "jan-4549995618761-958eeb",
-"category": "watch",
-"brand": "Apple",
-"name": "Apple Watch SE 3 GPS+Cellular 40mm アルミニウムケース",
-"capacity": "",
-"official": {
-"price": 50800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
-"source_label": "Apple（日本）公式ストア",
-"checked_at": "2027-01-02"
-},
-"stores": {
-"ichome": {
-"price": 31500,
-"condition": "未開封",
-"deduction": "△-3000",
-"url": "/productDetail/1378/1946",
-"code": "1378"
-},
-"morimori": {
-"price": 30000,
-"condition": "新品",
-"url": "/category/0303001/product/303744",
-"code": "303744",
-"count": 4
-}
-},
-"best_price": 31500,
-"best_store": "ichome",
-"diff": -19300,
-"rate": 62.0,
-"caution": false,
-"caution_note": "",
-"store_count": 2,
-"store_spread": 1500,
-"updated_at": "2027-01-02",
-"jans": [
-"4549995618761",
-"4549995618808",
-"4549995618884",
-"4549995618921"
-]
-},
-{
 "id": "jan-4549995507027-085b17",
 "category": "audio",
 "brand": "Beats",
@@ -25226,9 +25185,9 @@
 },
 "stores": {
 "ichome": {
-"price": 305500,
+"price": 300500,
 "condition": "未開封",
-"deduction": "ブラック,シルバー,グレイシャー-6000",
+"deduction": "ブラック,シルバー,グレイシャー-1000",
 "url": "/productDetail/1654/2318",
 "code": "1654"
 },
@@ -25260,13 +25219,13 @@
 }
 },
 "best_price": 305500,
-"best_store": "ichome",
+"best_store": "mobile",
 "diff": -19300,
 "rate": 94.1,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 900,
+"store_spread": 5000,
 "updated_at": "2027-01-02",
 "jans": [
 "4549995734225",
@@ -25801,6 +25760,50 @@
 ]
 },
 {
+"id": "jan-4549995618761-958eeb",
+"category": "watch",
+"brand": "Apple",
+"name": "Apple Watch SE 3 GPS+Cellular 40mm アルミニウムケース",
+"capacity": "",
+"official": {
+"price": 50800,
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source_label": "Apple（日本）公式ストア",
+"checked_at": "2027-01-02"
+},
+"stores": {
+"ichome": {
+"price": 30500,
+"condition": "未開封",
+"deduction": "△-3000",
+"url": "/productDetail/1378/1946",
+"code": "1378"
+},
+"morimori": {
+"price": 30000,
+"condition": "新品",
+"url": "/category/0303001/product/303744",
+"code": "303744",
+"count": 4
+}
+},
+"best_price": 30500,
+"best_store": "ichome",
+"diff": -20300,
+"rate": 60.0,
+"caution": false,
+"caution_note": "",
+"store_count": 2,
+"store_spread": 500,
+"updated_at": "2027-01-02",
+"jans": [
+"4549995618761",
+"4549995618808",
+"4549995618884",
+"4549995618921"
+]
+},
+{
 "id": "jan-4549995664614-0ca6fc",
 "category": "mac",
 "brand": "Apple",
@@ -26248,8 +26251,8 @@
 "morimori": {
 "price": 68500,
 "condition": "新品",
-"url": "/category/0304007/product/343331",
-"code": "343331",
+"url": "/category/0304007/product/343329",
+"code": "343329",
 "count": 3
 }
 },
@@ -31521,6 +31524,7 @@
 "ichome": {
 "price": 542000,
 "condition": "未開封",
+"deduction": "スターホワイト-1000",
 "url": "/productDetail/1659/2333",
 "code": "1659"
 },
@@ -38336,7 +38340,7 @@
 "ichome": {
 "price": 394000,
 "condition": "未開封",
-"deduction": "ブラック,シルバー,グレイシャー-10000",
+"deduction": "ブラック,グレイシャー-10000,シルバー-19000",
 "url": "/productDetail/1651/2309",
 "code": "1651"
 },
@@ -130587,20 +130591,20 @@
 "code": "11810"
 },
 "morimori": {
-"price": 6800,
+"price": 6600,
 "condition": "新品",
 "url": "/category/0104003/product/350933",
 "code": "350933"
 }
 },
-"best_price": 6800,
+"best_price": 6600,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 2,
-"store_spread": 800,
+"store_spread": 600,
 "updated_at": "2027-01-02",
 "jans": [
 "4961818045378"
@@ -157969,13 +157973,13 @@
 },
 "stores": {
 "morimori": {
-"price": 56000,
+"price": 52000,
 "condition": "新品",
 "url": "/category/0304008/product/276494",
 "code": "276494"
 }
 },
-"best_price": 56000,
+"best_price": 52000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -158035,13 +158039,13 @@
 },
 "stores": {
 "morimori": {
-"price": 62100,
+"price": 59000,
 "condition": "新品",
 "url": "/category/0304008/product/306731",
 "code": "306731"
 }
 },
-"best_price": 62100,
+"best_price": 59000,
 "best_store": "morimori",
 "diff": null,
 "rate": null,
@@ -229560,21 +229564,21 @@
 "count": 3
 },
 "morimori": {
-"price": 24900,
+"price": 22300,
 "condition": "新品",
-"url": "/category/0304007/product/316223",
-"code": "316223",
+"url": "/category/0304007/product/316225",
+"code": "316225",
 "count": 3
 }
 },
-"best_price": 24900,
-"best_store": "morimori",
+"best_price": 22500,
+"best_store": "mobile",
 "diff": null,
 "rate": null,
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 3900,
+"store_spread": 1500,
 "updated_at": "2027-01-02",
 "jans": [
 "6932554438258",
@@ -355116,7 +355120,7 @@
 },
 "stores": {
 "ichome": {
-"price": 1170,
+"price": 1160,
 "condition": "新品",
 "url": "/electricAppliance?category=20985614",
 "code": "4871"
@@ -355143,7 +355147,7 @@
 "caution": false,
 "caution_note": "",
 "store_count": 3,
-"store_spread": 10,
+"store_spread": 20,
 "updated_at": "2027-01-02",
 "jans": [
 "4547410377224"
