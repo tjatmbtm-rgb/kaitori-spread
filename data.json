@@ -1,7 +1,7 @@
 {
 "meta": {
-"generated_at": "2027-01-02T16:22+09:00",
-"fetched_at": "2027-01-02T16:22+09:00",
+"generated_at": "2027-01-02T19:28+09:00",
+"fetched_at": "2027-01-02T19:28+09:00",
 "sources": {
 "ichome": {
 "name": "買取一丁目",
@@ -19427,7 +19427,7 @@
 "capacity": "",
 "official": {
 "price": 46800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-gpsモデル-スターライト-アルミニウム-サンド-スポーツバンド-sm-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2027-01-02"
 },
@@ -26150,7 +26150,7 @@
 "capacity": "",
 "official": {
 "price": 50800,
-"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/40mm-cellularモデル-ミッドナイト-アルミニウム-ネイビーブルー-スポーツバンド-m-l-se",
+"source": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se",
 "source_label": "Apple 公式ストア（税込・型番一致）",
 "checked_at": "2027-01-02"
 },
